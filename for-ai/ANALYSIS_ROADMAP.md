@@ -1347,6 +1347,10 @@ The monotone threshold checkpoint, `6fad341`, passed its
 [workbook build and deployment](https://github.com/GeorgeFejer91/Respiratory-Modulation-of-Peripersonal-Space-Representation/actions/runs/43901964449).
 The tactile-baseline crossing checkpoint, `a450c9f`, passed its
 [workbook build and deployment](https://github.com/GeorgeFejer91/Respiratory-Modulation-of-Peripersonal-Space-Representation/actions/runs/43905432996).
+The complete boundary audit checkpoint, `a51d9e9`, passed its
+[workbook build, independent numerical validation and Pages deployment](https://github.com/GeorgeFejer91/Respiratory-Modulation-of-Peripersonal-Space-Representation/actions/runs/43976350092).
+The public overview and editor both returned HTTP 200 on 2026-11-23.
+The expanded boundary analyses remain native results.
 
 - [x] Q10.1 Record the target: six primary contrasts (three effects × two
   parameters), plus the established simple contrasts. Preserve the primary40
