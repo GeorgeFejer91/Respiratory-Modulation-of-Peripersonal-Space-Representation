@@ -2,6 +2,17 @@
 
 ## Session checkpoint
 
+- PPS replication review (2026-12-02): the lab-local plan and catalog crosswalk
+  are under `.for-ai-local/pps-replication-review/`. The review distinguishes
+  overall sound-paired speeding, trajectory dependence, spatial specificity,
+  boundary identification, and respiratory or Viscereality modulation. The
+  crosswalk retains field-level evidence status for the catalog records. The
+  existing analyses support average speeding and show a comparator-sensitive
+  SOA pattern. Spatial specificity and boundary modulation remain unresolved.
+  Reconcile Q10.2–Q10.4 with saved results before freezing a new response-level
+  analysis. Acquisition timing linkage, physiological compliance, and verified
+  collection order remain open. Local and remote `main` matched at `6c7d465`
+  at entry. The plan and catalog stay local.
 - PPS Kit repository access (2026-12-02): the
   [repository map](related-repositories/README.md) routes software, the methods
   paper, the publication catalog, and the private scoping-review archive. All
