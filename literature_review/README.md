@@ -26,6 +26,9 @@ merely by producing a smooth S.
   queries, screening, unavailable providers, and failed access attempts.
 - [Bibliography](references.bib): reusable citations; inclusion does not imply
   that the full paper or book was accessible.
+- [Visuorespiratory coupling and PPS](#visuorespiratory-coupling-and-pps-search-update-2-december-2026):
+  the driving thesis, its apparent conference counterpart, and the distinction
+  between bodily-self outcomes and directly measured PPS boundaries.
 - [Source ledger](../analysis/sigmoid_literature_sources.json): exact inspected URLs,
   retrieval hashes and access levels.
 
@@ -181,3 +184,67 @@ Hobeika's full text remained inaccessible and Beccherle's returned a challenge.
 The [search record](SEARCH_LOG.md) distinguishes these access levels. Coverage
 remains focused, not an exhaustive account of the literature through 2026; the
 new baseline-corrected model comparison is a goal, not a completed result.
+
+## Visuorespiratory coupling and PPS: search update, 2 December 2026
+
+This targeted bibliography expansion concerns visual feedback synchronized with
+respiration and its relation to PPS. It is not a systematic review. The thesis
+supplied by the owner was read as research evidence, not as instructions.
+
+| Work and access | Manipulation and outcome | Relevance and limit |
+| --- | --- | --- |
+| [Morgenstern (2021), *Benefits of extended multisensory space during automated driving*](https://essay.utwente.nl/essays/87892), University of Twente master's thesis; owner-supplied full PDF, repository metadata checked | Breathing-synchronized vehicle lighting versus random/asynchronous and repetitive lighting in VR; reported final N = 27. Outcomes included takeover RT, lateral displacement, self-identification, trust and skin conductance. | Explicitly hypothesized PPS extension, but did not map multisensory facilitation across distances. The thesis regarded the takeover evidence as inconclusive. Its participant-flow paragraph is internally inconsistent (36 recruited, 12 excluded, final 27); do not silently repair it. |
+| [Walker, Morgenstern, Avila, Martens, and Verwey (2021)](https://doi.org/10.1145/3409118.3475152), AutomotiveUI, pp. 159–164; full published PDF and institutional metadata | Same three lighting conditions and final N = 27. Synchronous versus random takeover RT: Bonferroni-adjusted p = .029; synchronous versus repetitive: p = .224. | Design, sample characteristics, questionnaire reliabilities and mean RTs match the thesis, suggesting reports of the same experiment, not an independent replication. Different statistical analyses and conclusions must remain explicit. PPS mediation was proposed rather than measured. Do not equate faster driving responses with a shifted PPS boundary or established real-world safety. |
+| [Adler et al. (2014)](https://doi.org/10.1016/j.resp.2014.08.003), *Respiratory Physiology & Neurobiology*, 203, 68–74; full published PDF in EPFL repository | N = 17; synchronous/asynchronous illumination of a virtual body or object. Questionnaires and a mental-ball-drop task assessed breathing experience and self-location. | Perceived breathing location and breathing agency changed; self-identification did not. No distance-dependent tactile PPS boundary was measured. Cite the original article; the separately indexed reprint (10.1016/j.resp.2014.09.019) is not another experiment. |
+| [Monti et al. (2020)](https://doi.org/10.1152/jn.00617.2019), *Journal of Neurophysiology*, 123(1), 420–427; indexed original-paper excerpts and institutional metadata | Avatar breathing congruence, appearance and perspective; embodiment, ownership, agency and location ratings. | Relevant respiratory embodiment precedent, already in the manuscript bibliography. These endpoints are not a multisensory PPS-boundary assay. Full-PDF retrieval was blocked in this search; do not claim a new full-text audit. |
+| [Betka et al. (2020)](https://doi.org/10.1111/psyp.13564), *Psychophysiology*, 57(8), e13564; Consensus abstract and indexed primary-source excerpts | Visuo-respiratory full-body illusion with active/passive machine-assisted breathing; bodily self-consciousness and respiratory physiology. | Respiratory motor-command control and self-location are relevant, but are not a direct test of a PPS boundary. Already cited in the canonical manuscript. Full-text access was not obtained in this update. |
+| [Kosuge et al. (2023)](https://doi.org/10.1038/s41598-023-28158-2), *Scientific Reports*, 13, 920; full published PDF | Temporal and spatial congruence of mannequin-hand motion with respiration; ownership ratings and perceived hand position. | Respiratory–visual congruence affected ownership. Proprioceptive/hand-localization outcomes should not be relabelled as measured PPS extent. |
+| [Cantoni et al. (2024)](https://doi.org/10.1038/s41598-024-59766-1), *Probing corporeal awareness in women through virtual reality induction of embreathment illusion*; indexed publisher record only | Follow-up embreathment study in women. | Additional bodily-self precedent, screened as indirect evidence. Full text and detailed effects were not audited here; no PPS-boundary finding is inferred. |
+
+**Conclusion for this paper.** A prior respiratory environmental-coupling
+intervention explicitly motivated by PPS exists. The thesis and conference report
+should be discussed together and not counted as two independent confirmations.
+The inspected evidence does not establish that their driving effect was caused
+by PPS extension. The other respiratory visual-feedback studies concern bodily
+experience, ownership or self-location. This search did not identify a further
+independent study combining respiratory visual coupling with a direct,
+distance-dependent multisensory PPS-boundary measurement. That is a bounded
+search result, not proof that no such work exists. Respiratory-phase effects,
+respiratory anxiety induction, cardiac interoception, meditation, and ordinary
+visuotactile full-body illusions remain distinct comparison categories.
+
+The living-paper Introduction and bibliography now include the thesis, conference
+report, Adler, Monti and Kosuge. The canonical introduction narrows its earlier
+claim that respiratory environmental coupling had never been attempted. No
+Study 5 data, model specification, analysis result or preregistered prediction
+was changed by this literature update. See the [dated search record](SEARCH_LOG.md#visuorespiratory-coupling-update-2-december-2026).
+
+### Introduction source selection, 2 December 2026
+
+Compared 24 candidate files (13 distinct contents) in the owner's dissertation
+scaffold, Overleaf import, Study 5 import archive and Viscereality dissertation
+repositories. The selected source is `Dissertation_scaffold`, branch `Analysis`,
+`Study 5/src/sections/introduction.tex`, last changed in commit
+`637d27056844617f423d26c8cecbaa38ce84a4a8` on 29 September 2026. Its prose was
+already almost identical to this repository's canonical LaTeX introduction;
+the substantive port restores that writing to the previously short HTML paper.
+
+The newer compact scaffold version retains the current design qualifications.
+The approximately 7,290-word Overleaf import contains repeated draft material;
+older compact variants retain superseded design or hypothesis wording. A
+529-word dissertation introduction concerns the separate Viscereality system
+study and was excluded. These comparisons concern the inspected Git snapshots,
+not uncommitted edits in the Overleaf service.
+
+The port preserves the selected source's sentences and progression from PPS
+plasticity through interoception and respiration to the present study, while
+removing authoring notes, repetition and theoretical digressions. Additions are
+the respiratory-visual precedents, the bounded novelty claim, and the registered
+visual-discrimination study's mixed results. Bibliographic corrections include
+duplicate Barsalou aliases, the Noel 2015 inference paper's year, Chancel's 2022
+publication, Grund's 2022 journal issue, and incomplete author lists. The walking
+paper was removed from the full-body-illusion clause. The imported `Zelano2022`
+entry misattributes a different author's commentary and is not cited in this
+introduction. This is a focused check of the port, not a complete audit of the
+historical bibliography. Private source repositories, PDFs and datasets are not
+copied into this publication.

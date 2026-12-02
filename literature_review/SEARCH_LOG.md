@@ -144,3 +144,63 @@ and institutional reports. No directly matching respiratory-phase external
 synchrony-judgment experiment was identified in these queries; no absence claim
 or direct replication is inferred. Consensus required reauthentication, so native
 web search/open supplied the evidence. No additional fitted model was run.
+
+## Visuorespiratory coupling update, 2 December 2026
+
+Mixed known-paper/bibliography-expansion route under `multi-source-web-search`.
+First read the owner's Morgenstern thesis; verify its year and public source in
+the University of Twente repository. Then use Consensus and general web search
+for candidate discovery, and original publisher/institutional sources for the
+selected evidence. No private research text or participant data were sent to
+search services.
+
+- Consensus queries: “Studies experimentally testing visuorespiratory
+  synchronization coupling visual feedback of breathing and peripersonal space
+  boundaries or multisensory near-body space. Distinguish direct peripersonal
+  space measurement from body ownership and self-location”; and
+  `"visuo-respiratory" "peripersonal" OR "breathing" "near-body space"`.
+  These searches actually ran, unlike the unavailable-Consensus search recorded
+  for the October review. Most hits were indirect bodily-self or general PPS
+  literature. Candidate identity is not evidence that a full paper was read.
+- Web discovery/refinement: `"visuo-respiratory" "peripersonal"`,
+  `"visuorespiratory" "peripersonal"`, `"respiration" "peripersonal space" "synchrony"`,
+  `"breathing" "peripersonal space" "Adler"`, the exact Morgenstern thesis
+  title, the exact Walker conference title, and the Adler/Monti/Betka titles.
+- Counterevidence/coverage pass: `"visuo-respiratory" "boundary"`,
+  `"respiratory" "PPS" "synchronization"`, and broad
+  `"breathing" "peripersonal space"` queries with duplicate sites excluded.
+  This distinguishes real boundary assays from generic embodiment, meditation,
+  anxiety induction, cardiac synchrony and physiology/electronics false positives.
+  A 2024 female embreathment follow-up was recorded as indirect, indexed-only
+  evidence. The owner's related registration is not an independent completed study.
+- Original full PDFs obtained/read: Morgenstern (owner-supplied), Walker
+  (University of Twente published version), Adler (EPFL published version), and
+  Kosuge (Nature published version). The [comparison table](README.md#visuorespiratory-coupling-and-pps-search-update-2-december-2026)
+  records each actual access level and transfer limit.
+- Access limits: PMC pages returned a browser/reCAPTCHA check; Europe PMC XML
+  returned an HTTP 500 for Monti and timed out for Betka; the Monti institutional
+  PDF download returned HTTP 403. The discovered Consensus full-text call was
+  rejected as unavailable by the server. Publisher/DOI opens also failed for some
+  records. Monti, Betka and Cantoni remain explicitly below a full-text audit.
+- Stop rule: refined searches converged on the driving report and respiratory
+  embodiment family; no further independent direct PPS-boundary/coupling
+  experiment was identified. This is a targeted narrative search, not an
+  exhaustive database review or a claim of field-wide absence.
+
+The source PDFs and extraction/rendering files stay in ignored local QA storage;
+only citations, paraphrased evidence and this access record are published.
+
+Introduction-port checks also resolved missing DOI metadata through exact-title
+Crossref queries and primary publisher/PubMed/institutional records. Inspected
+sources include [Kluger et al.](https://elifesciences.org/articles/70907),
+[Grund et al.](https://pubmed.ncbi.nlm.nih.gov/34853084/),
+[Nguyen et al.](https://pubmed.ncbi.nlm.nih.gov/32650253/),
+[Mizuhara and Nittono](https://onlinelibrary.wiley.com/doi/abs/10.1111/psyp.14261),
+and the [published Zaccaro PDF](https://ricerca.unich.it/retrieve/f3869a30-9f63-4e55-8967-7121d0d670ad/1-s2.0-S1053811922006632-main.pdf).
+The latter and Wiley abstract were readable; eLife returned a client challenge
+and PubMed opens were incomplete, so indexed primary records and DOI metadata
+support those bibliographic corrections. Crossref rate-limited some requests;
+unavailable requests were not treated as full-text inspection. The Wiley abstract
+reports a fear-discrimination advantage during inhalation, no contrast-
+discrimination advantage, and no respiratory-phase ERP differences. This
+qualifies, rather than uniformly confirms, the respiratory-perception account.

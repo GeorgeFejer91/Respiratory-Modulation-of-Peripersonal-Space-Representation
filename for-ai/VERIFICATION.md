@@ -113,7 +113,7 @@ raw/corrected pairing and units, trial selection/empty/reset, CSV/SVG export,
 exact-value keyboard/touch access, zero/full extents, responsive controls and
 actual Pretext. Verify the bundled D3 version/license and integrity receipt.
 Run `node workbook/check_citations.cjs URL`: every author–year link resolves to
-one full APA entry and DOI; popovers support focus/Escape and enlarged-text/phone
+one full APA entry and DOI or stable original-source URL; popovers support focus/Escape and enlarged-text/phone
 reflow, and links fall back to the end References segment. Verify primary-source
 claims and metadata, include contrary findings and document unavailable access.
 No chart enhancement may change the numerical results or archived model engine. Check the linked

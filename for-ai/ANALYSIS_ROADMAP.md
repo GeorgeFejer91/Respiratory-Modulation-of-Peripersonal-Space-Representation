@@ -2,6 +2,21 @@
 
 ## Session checkpoint
 
+- Writing update (2026-12-02): compared 24 introduction files (13 distinct
+  contents); selected the 29 September scaffold version, already nearly identical
+  to the canonical LaTeX prose, and ported a compact version to the HTML paper.
+  The [source selection and literature comparison](../literature_review/README.md#introduction-source-selection-2-december-2026)
+  document the retained wording, cuts, corrected references and narrow novelty
+  claim. Morgenstern's thesis and the matching Walker conference report are
+  distinguished from direct distance-dependent PPS measurement.
+- Local writing gates passed: 75 workbook tests in the configured Python 3.12
+  environment; production site build; Chromium overview and all 73 citation links,
+  including keyboard/Escape, phone reflow, enlarged/spaced text and actual Pretext.
+  The 58-page LaTeX PDF was compiled with Tectonic and visually checked across
+  all pages, with changed introduction/reference pages inspected at larger scale.
+  Its manifest preserves the prior analysis ZIP and all analysis/figure hashes.
+  Typst text/bibliography were synchronized; its PDF was not compiled. Source
+  push, exact Pages CI/deployment and live checks remain the next publication gates.
 - The [living publication](#active-goal--github-pages-as-the-analysis-workspace-and-living-preprint)
   and the [Bayesian PPS evidence goal](#active-goal--usable-bayesian-evidence-for-experimental-pps-parameter-effects)
   remain open. The release-based [boundary method audit](#boundary-method-audit-and-extension--2026-11-16)

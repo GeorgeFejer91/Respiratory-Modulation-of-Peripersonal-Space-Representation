@@ -24,7 +24,10 @@ Native counters preserve figure/table/section references. Two uncaptioned tables
 remain unnumbered. Statistical-expression commas are preserved explicitly to
 avoid Pandoc 3.6.4 converting them to spacing. Bibliography aliases are materialized
 as their cited keys, with bibliographic fields otherwise unchanged. Distinct
-source records for the same Barsalou paper remain distinct.
+source records for the same Barsalou paper remain in the bibliography, but the
+December 2026 introduction cites that paper once. Its text and cited metadata
+were refreshed from the compact canonical introduction; the source-selection
+record is in `../../literature_review/README.md`.
 
 Typography, pagination, float placement, and APA citation/reference formatting
 differ from the LaTeX build. Typst's built-in APA formatter can add a date comma
