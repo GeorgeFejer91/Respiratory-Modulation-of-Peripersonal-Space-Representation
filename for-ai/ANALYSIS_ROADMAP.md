@@ -2,6 +2,13 @@
 
 ## Session checkpoint
 
+- PPS Kit repository access (2026-12-02): the
+  [repository map](related-repositories/README.md) routes software, the methods
+  paper, the publication catalog, and the private scoping-review archive. All
+  four local routes resolve to separate Git roots and their entry points were
+  readable on the lab PC. The private locators and checkouts are Git-ignored.
+  Use the map for the next cross-project task. The guide changes build on
+  `origin/main` at `6a7416f` and are outside the Pages workflow's path filter.
 - Writing update (2026-12-02): compared 24 introduction files (13 distinct
   contents); selected the 29 September scaffold version, already nearly identical
   to the canonical LaTeX prose, and ported a compact version to the HTML paper.
