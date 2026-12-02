@@ -15,8 +15,16 @@
   The 58-page LaTeX PDF was compiled with Tectonic and visually checked across
   all pages, with changed introduction/reference pages inspected at larger scale.
   Its manifest preserves the prior analysis ZIP and all analysis/figure hashes.
-  Typst text/bibliography were synchronized; its PDF was not compiled. Source
-  push, exact Pages CI/deployment and live checks remain the next publication gates.
+  Typst text/bibliography were synchronized; its PDF was not compiled. Manifest
+  source hashes were also checked against committed LF Git blobs; recompilation
+  produced 58 page renderings pixel-identical to the reviewed pages.
+- Source `5de75f17ac22656d150fa49dd5f7ed704e8d6845` was pushed with its exact
+  remote SHA verified. [Pages run 46933681754](https://github.com/GeorgeFejer91/Respiratory-Modulation-of-Peripersonal-Space-Representation/actions/runs/46933681754)
+  passed the production build, fixed analyses, independent numerical validation
+  and deployment. The live Chromium overview and all-citation checks passed.
+  Served introduction/reference sections match the source, and served `paper.pdf`
+  matches the reviewed PDF SHA-256. This documentation-only checkpoint records
+  that deployment; it does not require another site rebuild.
 - The [living publication](#active-goal--github-pages-as-the-analysis-workspace-and-living-preprint)
   and the [Bayesian PPS evidence goal](#active-goal--usable-bayesian-evidence-for-experimental-pps-parameter-effects)
   remain open. The release-based [boundary method audit](#boundary-method-audit-and-extension--2026-11-16)
@@ -32,10 +40,10 @@
 - Source timing and recording linkage still need verified mappings. The
   last-30 sensitivity remains blocked on verified collection order and cohort
   membership. Retain the existing evidence limits in Q0.5, Q1.7 and Q10.8.
-- On 2026-12-02, the context check and changed Markdown links passed for the
-  `for-ai` refresh. At entry, the clean `main` checkout matched `origin/main` at
-  `3b23fa0`. The Pages path filter excludes these guidance edits. Recheck Git
-  and deployment state at the next session.
+- At writing-task entry, clean `main` matched `origin/main` at `288d26c`.
+  Historical branches and both other registered worktrees were preserved.
+  The writing task is complete; resume the analysis checklist above without
+  treating literature edits or deployment as evidence of scientific readiness.
 
 ## Active goal — GitHub Pages as the analysis workspace and living preprint
 
