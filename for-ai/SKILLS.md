@@ -16,7 +16,6 @@ Higher-priority instructions and the current user request always win.
 
 | Work | Skill | Policy |
 | --- | --- | --- |
-| Any coding, refactor, fix, or code review | `ponytail` | Required when installed: reuse existing owners, prefer native/standard features, and implement the smallest complete change. If unavailable, disclose that and apply the YAGNI rules in `PROJECT.md`. |
 | Academic literature and scientific evidence | Connected Consensus tools | Conditional: use the configured Consensus server first when available; an exact `consensus-mcp` skill source has not been identified. |
 | Current external facts outside academic literature | `multi-source-web-search` | Conditional: verify unstable claims with primary sources. |
 
@@ -59,8 +58,9 @@ Pins, per-file hashes, licenses/adaptations and capability limits are recorded i
 `orchestration/project_skills_installation.json`; `install_project_skills.py`
 reuses reviewed canonical local source checkouts. These are instruction assets,
 not application dependencies. GSD workflow references resolve to its pinned source
-checkout; the compiled GSD CLI, optional hooks and configuration were not installed
-or verified. RTK guidance is installed; the RTK executable remains unavailable.
+checkout; that restoration did not install or verify the compiled GSD CLI,
+optional hooks, configuration or the RTK executable. Check current availability
+before use and follow the shared fallback below when needed.
 
 The owner-requested `multi-source-web-search` and `ponytail` skills are installed
 in the environment's user skill directory. Their pinned repositories and reviewed
@@ -140,23 +140,24 @@ guides under `for-ai/skills/` as documented fallbacks when the corresponding
 installed tools are unavailable. Preserve those guides and the existing
 task-state owner; load only task-relevant bodies and references.
 
-At session start, read the durable project goal and resume its active checklist.
-Use GSD `.planning/STATE.md`, `ROADMAP.md`, and the active phase plan when
-present; otherwise reuse the existing task owner. Before ending, record
-completed items with evidence, blockers, the next concrete action, and observed
-branch/commit/publication state. Keep the overall goal open until its own
-acceptance criteria pass. Do not create a duplicate progress ledger.
+At session start, read the project goal in [`PROJECT.md`](PROJECT.md) and resume
+the active checklist in [`ANALYSIS_ROADMAP.md`](ANALYSIS_ROADMAP.md#session-checkpoint).
+If the project adopts GSD phase files, link to `.planning/STATE.md`, `ROADMAP.md`,
+and the active phase plan for that work. Before ending, record completed items
+with evidence, blockers, the next action, and observed Git and publication state
+in the existing checklist. Keep the overall goal open until its acceptance
+criteria pass. Keep one progress ledger per task.
 
 | Scope | Required route |
 | --- | --- |
-| Shell output in every project | `rtk`; use supported compact commands, with raw reads for editing, parsers, hashes, and exact evidence |
-| Token use in every project | `saia-task-router` before delegation or subagent spawn. Use local tools for deterministic work and offload only provider-authorized inputs. Continue in the current agent if SAIA is unavailable. |
-| Lifecycle in every project | Use installed `gsd-help` when available; otherwise the nested `gsd-core-workflow` guide is the documented fallback. Reuse the existing roadmap/state owner. |
-| Engineering in every project | Use installed `superpowers-using-superpowers` when available; otherwise the nested `superpowers-workflow` guide is the documented fallback. Preserve similarly named local skills. |
-| Coding and review | `ponytail`, then the affected domain skill |
+| Shell output in every project | Use `rtk` for supported compact output. Keep editing, parser input, hashes and exact evidence raw. Use bounded native commands when the RTK executable is unavailable. |
+| Token use in every project | Use `saia-task-router` at task entry and before delegation or subagent spawn. Use local tools for deterministic work and offload only provider-authorized inputs. Continue in the current agent if SAIA is unavailable. |
+| Lifecycle in every project | Use `gsd-help` to select an unfamiliar workflow and use its bounded outcome and evidence practices inline for small changes. For active GSD phases, use `gsd-progress` or `gsd-resume-work` with the existing state. The nested `gsd-core-workflow` guide is the fallback. |
+| Engineering in every project | Use `superpowers-using-superpowers` to select relevant `superpowers-*` practices. The nested `superpowers-workflow` guide is the fallback. Preserve similarly named local skills. |
+| Coding and review | Use `ponytail`, then the affected domain skill. If `ponytail` is unavailable, report it and apply the project’s YAGNI rules. |
 | Existing Rust/Tauri application | `tauri-rust-developer` |
 | Integrated app/CLI/browser-companion creation or broad migration | `tauri-remote-app-builder`; preserve the requested product scope |
-| Remote browser/phone authority and transport | `tauri-browser-remote-control` |
+| BRSP/1 browser/phone control, pairing and state synchronization | `browser-remote-sync-protocol` |
 | Text-bearing HTML/CSS or WebView UI | `uncodixfy-pretext` with `ponytail`; actual Pretext measurement plus rendered checks |
 | Live-page bounded settings, controls and resizable panels | Required general formatting route: `uncodixfy-pretext` → `references/accordion-stretch.md`; preserve anchors, group order, readable type, full-text access and actual Pretext/rendered checks. See the formatting contract in `PROJECT.md`; long text and complete tables retain document flow. |
 | MobX suitability or an existing MobX state boundary | `mobx-integration`; preserve the current framework and state owners; adopt only within the authorized task |
@@ -173,9 +174,9 @@ Never split table rows or columns across Next/Previous buttons. Use the project'
 existing table owner and preserve full values, keyboard access and responsive
 layout.
 
-GSD owns active phase plans and task state. Superpowers techniques operate
-inside that workflow. Keep one plan and state owner. Preserve an existing
-spec workflow and link its context instead of creating a competing plan.
+When GSD phase files exist, they own their phase plans and task state.
+Superpowers techniques operate inside the active workflow. Keep one plan and
+state owner. Preserve an existing spec workflow and link its context.
 Use one review and evidence record for the shared requirement. Current user
 decisions and continuing execution authorization take precedence over toolkit
 approval menus. Use the actual harness's tools and permitted models.

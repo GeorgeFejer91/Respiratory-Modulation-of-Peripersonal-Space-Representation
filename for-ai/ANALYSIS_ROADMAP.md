@@ -1,5 +1,27 @@
 # Analysis and living-publication roadmap
 
+## Session checkpoint
+
+- The [living publication](#active-goal--github-pages-as-the-analysis-workspace-and-living-preprint)
+  and the [Bayesian PPS evidence goal](#active-goal--usable-bayesian-evidence-for-experimental-pps-parameter-effects)
+  remain open. The release-based [boundary method audit](#boundary-method-audit-and-extension--2026-11-16)
+  has archived native results and a verified Pages deployment of source
+  `a51d9e9`. The expanded boundary models remain native analyses. Browser
+  execution and author review remain separate acceptance gates.
+- For the next analysis pass, reconcile Q10.2–Q10.4 with the versioned trial
+  cleaning, session-time and boundary-method specifications and outputs. Record
+  which requirements have checked evidence and freeze the scope of any remaining
+  justified fit before estimating new effects. If continuing browser migration,
+  use the [coverage inventory](../results/BROWSER_COVERAGE.md) to choose one
+  method and verify its actual browser download against the native reference.
+- Source timing and recording linkage still need verified mappings. The
+  last-30 sensitivity remains blocked on verified collection order and cohort
+  membership. Retain the existing evidence limits in Q0.5, Q1.7 and Q10.8.
+- On 2026-12-02, the context check and changed Markdown links passed for the
+  `for-ai` refresh. At entry, the clean `main` checkout matched `origin/main` at
+  `3b23fa0`. The Pages path filter excludes these guidance edits. Recheck Git
+  and deployment state at the next session.
+
 ## Active goal — GitHub Pages as the analysis workspace and living preprint
 
 ### A4 living publication on the main page — 2026-11-12
@@ -1426,9 +1448,6 @@ Publication: the audited native source/results have been pushed normally to
 `main`, with the remote SHA verified. Automatic workbook checks are separate
 from native-model verification and do not establish browser execution of these
 new models.
-The shared RTK/GSD/Superpowers skill baseline is unavailable
-in this environment; use the existing roadmap and context checks as the bounded
-fallback rather than installing dependencies or creating a second progress ledger.
 
 ## Completed computation — explicitly visible, shape-constrained Bayesian sigmoid
 

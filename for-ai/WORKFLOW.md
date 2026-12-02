@@ -2,7 +2,8 @@
 
 ## Working loop
 
-1. Read `AGENTS.md`, then the router and task-owned files.
+1. Read `AGENTS.md`, then the router, active roadmap checkpoint and task-owned
+   files. Apply `saia-task-router` before selecting a worker route.
 2. Inspect Git status, branch, remotes, relevant code, tests, and recent history.
 3. Preserve user work and distinguish pre-existing failures from regressions.
 4. Apply YAGNI: check the existing owner before adding anything.
@@ -23,9 +24,10 @@ changes:
 - security, privacy, safety, licensing, or publication boundary;
 - durable decision or repeatedly rediscovered failure mode.
 
-Do not store chat transcripts, daily narration, raw logs, transient branch
-names, private machine paths, speculative ideas, secrets, participant data, or
-facts already obvious from source and tests.
+Keep chat transcripts, narration, raw logs, private machine paths, speculative
+ideas, secrets and participant data out of project memory. Record Git and
+publication observations in the active roadmap checkpoint and recheck them at
+the next session. Keep workflow policy focused on durable rules.
 
 ## Analysis promotion
 
@@ -73,11 +75,10 @@ changes. This is continuing authorization to commit and push validated task-owne
 work and publish live-page changes; do not ask again for routine commits, pushes
 or permitted integration. The rule persists across sessions until the owner changes it.
 
-Owner reaffirmation (2026-10-23): keep completed work pushed regularly. The active
-Codex hourly follow-up checks this repository and its worktrees, commits and pushes
-verified public-safe work, and preserves historical branch checkpoints without
-automatically merging them. Keep ignored/private material excluded and unfinished
-concurrent edits intact. Verify remote SHAs; report meaningful pushes or blockers.
+Owner reaffirmation (2026-10-23): keep verified, public-safe work pushed regularly
+and preserve historical branch checkpoints without automatically merging them.
+Keep ignored or private material excluded and unfinished concurrent edits intact.
+Verify remote SHAs and report meaningful pushes or blockers.
 
 Use the installed Superpowers verification/branch-finishing skills when present;
 otherwise use the reviewed local

@@ -29,7 +29,7 @@ the easiest interpretation.
 | Need | Read |
 | --- | --- |
 | Scope, goals, boundaries, architecture, current state | [`PROJECT.md`](./PROJECT.md) |
-| Results-first questions, ordered checklist and progress | [`ANALYSIS_ROADMAP.md`](./ANALYSIS_ROADMAP.md) |
+| Resume active work, find current blockers and read the ordered checklist | [`ANALYSIS_ROADMAP.md`](./ANALYSIS_ROADMAP.md#session-checkpoint) |
 | Which installed skills apply and in what order | [`SKILLS.md`](./SKILLS.md) |
 | Structure a live paper, explain preprocessing or assess multiverse templates | [`LIVE_PAPER_REFERENCES.md`](./LIVE_PAPER_REFERENCES.md) |
 | Choose a scientific web plot, library, SVG schematic or worked example | [`visualization/README.md`](./visualization/README.md), then only the selected toolkit profile |
@@ -45,8 +45,8 @@ task touches.
 ## Session loop
 
 1. Resolve the repository root and inspect Git status before changing anything.
-2. State the requested observable outcome and select the task-owned documents,
-   skills, and verification gates.
+2. Read the active roadmap checkpoint, then select the task-owned documents,
+   skills, and verification gates for the requested outcome.
 3. Inspect the existing owner before adding code, files, dependencies, or
    abstractions.
 4. Make the smallest complete change and preserve unrelated work.
