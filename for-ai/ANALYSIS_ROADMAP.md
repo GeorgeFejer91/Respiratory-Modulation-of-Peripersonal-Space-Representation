@@ -2,6 +2,19 @@
 
 ## Session checkpoint
 
+- Full-cohort PPS analysis (2026-12-02): the
+  [native replication batch](orchestration/pps_replication/README.md) executed
+  on all 42 released records at the owner's request, with the original 40-record
+  analysis retained for linkage sensitivity. The main response models account
+  for the shared recording. The overall pooled benefit was 18.81 ms
+  (cluster 95% CI 10.61–27.01). The near–far contrast depends on the timing
+  reference. The registered and adjusted analyses leave phase/coupling
+  modulation unresolved. Frequentist profiles included zero for all active
+  shape contrasts. Both Bayesian reductions were executed and kept their failed
+  sampling gates. The linked acquisition/timing and physiological evidence
+  remain open. Local tables, diagnostics and the evidence report are in
+  `.for-ai-local/pps-replication-full/`. The batch has no Pages changes and starts
+  from clean local and remote `main` at `ce2c553`.
 - PPS replication review (2026-12-02): the lab-local plan and catalog crosswalk
   are under `.for-ai-local/pps-replication-review/`. The review distinguishes
   overall sound-paired speeding, trajectory dependence, spatial specificity,
@@ -1418,11 +1431,13 @@ The expanded boundary analyses remain native results.
 - [x] Q10.1 Record the target: six primary contrasts (three effects × two
   parameters), plus the established simple contrasts. Preserve the primary40
   cohort, fixed cleaning, all earlier results and unadjusted frequentist outputs.
-- [ ] Q10.2 Freeze a finite extension specification before new effect estimates:
+- [x] Q10.2 Freeze a finite extension specification before new effect estimates:
   nuisance adjustments, reduced boundary-only/shared-sharpness and
   sharpness-only/shared-boundary models, proper priors, diagnostic gates,
   simulation counts and numerical extension/stopping budgets. Select restrictions
   by scientific rationale and predictive adequacy, never by favorable contrasts.
+  The [replication batch specification](orchestration/pps_replication/SPECIFICATION.md)
+  fixes these rules and records the full-cohort amendment and the later numerical check.
 - [ ] Q10.3 Audit trial index, block, intervention order and baseline calibration
   for identifiable nuisance effects. Verify source-dependent timing before
   changing baseline matching; retain unresolved timing/linkage as explicit limits.
@@ -1439,9 +1454,16 @@ The expanded boundary analyses remain native results.
   uncertainty, using original global trial order across both interventions.
   `results/trial_cleaning/session_specification.json` fixes five adjusted fits and
   five additional matched predictive folds; early fits remain sensitivity only.
-- [ ] Q10.4 Fit the frozen joint hierarchical candidates with baseline and
+  The full-cohort audit is complete at the released-data level. A private-source
+  review found partial correspondence. Verified timing calibration for all
+  release records and physiological compliance still require linked source data.
+- [x] Q10.4 Fit the frozen joint hierarchical candidates with baseline and
   individual-fit uncertainty. Keep Gaussian/robust references and every failed
   fit. Do not use ANOVAs on pooled posterior medians as independent evidence.
+  The two reduced linear-time Bayesian models ran in both cohorts with the
+  original nuisance likelihood and the canonical cleaning. They exhausted the
+  fixed extension and remained below the full diagnostic gate. The signed
+  mixed likelihood and held-probe tests independently leave geometry unresolved.
 - [x] Q10.5 Export all six primary contrasts and simple contrasts for the declared
   trial-cleaning/session-time batch: posterior
   estimate, 95% credible interval and directional probability, with physical units
@@ -1464,6 +1486,8 @@ The expanded boundary analyses remain native results.
   cohort before fitting. Keep the existing quality/linkage exclusions and report
   the actual retained count. Existing pooled posterior draws cannot substitute
   for a subgroup refit. This post-results sensitivity is exploratory.
+  The owner requested the full 42-record cohort for the 2026-12-02 replication batch,
+  superseding the last-30 request for that execution.
 
 Status: **DECLARED CLEANING/TIME BATCH VERIFIED; BROADER GOAL OPEN.**
 `results/trial_cleaning/RESULTS.md` records the eight unadjusted fits/fifteen
@@ -1720,16 +1744,17 @@ result. Existing results and diagnostic failures remain part of the evidence.
   Include constant, linear distance, log distance and sigmoid models; distinguish
   a literature replication, a generic sensitivity and an unsuitable/unidentifiable
   model. Add justified methods by dated amendments, preserving earlier results.
-- [ ] Q3.13 Fit the frequentist nonlinear counterpart and linear/log-distance
+- [x] Q3.13 Fit the frequentist nonlinear counterpart and linear/log-distance
   repeated-measures models. Test Condition, Phase and their interaction for shape
   parameters or distance coefficients, with participant dependence and uncertainty
   from both Baseline and AT. Include profile/parametric bootstrap, whole-person
   resampling and valid paired contrasts; report singular/nonidentified fits.
-  **PARTIAL:** individual grid/continuous NLS, paired RM ANOVA, multivariate,
-  permutation/rank/sign and refit checks are computed. A separate nonlinear
-  mixed-effects fit and profile-likelihood confidence sets were not run;
-  R/nlme is unavailable in the current environment. Refit stability intervals
-  are not claimed to have calibrated confidence coverage.
+  The [native replication batch](orchestration/pps_replication/README.md) runs
+  a separate Gaussian nonlinear mixed likelihood, factorial profile grids,
+  paired held-probe comparisons, whole-person refits and parametric recovery.
+  The original individual NLS, paired and multivariate tests remain available.
+  Profile support is conditional on the sigmoid. The finite recovery and stability
+  checks do not establish calibrated physiological boundary intervals.
 - [x] Q3.14 Fit corresponding Bayesian linear/log-distance models and declared
   robust/prior sensitivities. Separate log distance from log RT; corrected RT can
   be negative. Report posterior contrasts and explicitly specified Bayes factors
