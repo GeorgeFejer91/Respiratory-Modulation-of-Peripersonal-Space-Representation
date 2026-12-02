@@ -1,6 +1,6 @@
 {
   "status": "Analysis draft for author review",
-  "pdf_sha256": "3361c0f9140e7e07f10b0cefce5a820d352dde56ff87b32ae0638fa145d50a09",
+  "pdf_sha256": "bacbcc6393b3a306018a975ab9a94cde674a5d87ac0a5efdd1cfca7647f4aac0",
   "manuscript_sha256": {
     "manuscript/figures/Fig1.png": "b510ecd71eb8f50be81446b500fbcf5e04be67b6c147281a97cd4515bb533a6f",
     "manuscript/figures/study5_current_rt_soa_curves.png": "8001a6e2b695e4825de0161a5fab07c49544e2f4c4ae9c4ac691b6a79b84ae5f",
@@ -18,11 +18,11 @@
     "manuscript/figures/study5_spatial_pps.png": "c1d21fdfa8ef519f5e3b16fd57ea930b30c896ccbc0cd9cffb86a2b2a611f283",
     "manuscript/figures/trial_design.png": "283937e6ac478112a9099997038d49b86f0e91ea7fa8e96776614bb0b85113a6",
     "manuscript/main.tex": "3382b061ab9b341320fe50eb50c4c34fb8d3c132ce508b1153f017167beb34c0",
-    "manuscript/references.bib": "6d224a5a7429cfd9870c2d914a1e0049f6ce605e9d7aa6840ff83145122752e3",
+    "manuscript/references.bib": "f57fffd64d1661635ecb40224e242c2c118a392f2231827488124b68cd9d597b",
     "manuscript/sections/abstract.tex": "a3b480dad8bc843027b868bccf7c3a6dedec3f1c0a10b56d8e7e45e89bf3d81b",
     "manuscript/sections/acknowledgements.tex": "f28c5f648e96f0ec1527a5a1c00dcf8cf2a000c988c24a110ca04404c03c570b",
     "manuscript/sections/discussion.tex": "091b5dad2af66125a6b9d352d82fd834953a0eb2c28ced88c10ebb436a20ce30",
-    "manuscript/sections/introduction.tex": "7586cca008fd17b3f145506ab09d4c83569a9d6b79ef11a580fcbeeddcfc2033",
+    "manuscript/sections/introduction.tex": "9b548660ef808fadecb1a2b318a5b7bcaf276a4c32bdbf68bc2afa5ddfb856fc",
     "manuscript/sections/methods.tex": "33b3e72dcce4eaf7cc202e91167b342055200c1ea26f79a605890798a8d679bd",
     "manuscript/sections/results.tex": "c1f3ac7256f4b604b6f1a2f40ed74ab6716c72fc16789765cc814a2ca6b3e4f4",
     "manuscript/typst/figures/Fig1.png": "b510ecd71eb8f50be81446b500fbcf5e04be67b6c147281a97cd4515bb533a6f",
@@ -38,7 +38,7 @@
     "manuscript/typst/figures/study5_spatial_change.png": "d596ccda9bb750c4317a1f628defbed8ab064c4bb999a8e9bd03cfae8d5ebda4",
     "manuscript/typst/figures/study5_spatial_pps.png": "c1d21fdfa8ef519f5e3b16fd57ea930b30c896ccbc0cd9cffb86a2b2a611f283",
     "manuscript/typst/figures/trial_design.png": "283937e6ac478112a9099997038d49b86f0e91ea7fa8e96776614bb0b85113a6",
-    "manuscript/typst/references.bib": "d24f3c761870ff0ac681b07f8b757dc0f02d7e7a38a0a4402fcc8b18175d4d06"
+    "manuscript/typst/references.bib": "55802182e21094eef521c83035ed02502b94d681ceba37a3bf0a40f6382c817b"
   },
   "browser_zip_sha256": "36158045cf8d1e2080f08ef1e0db4f8b0006006536bcd1ff0a52f5763ae2a11a"
 }
