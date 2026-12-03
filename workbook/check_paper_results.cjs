@@ -13,6 +13,16 @@ const sourceFiles = {
   'paper-boundary': ['boundary', 6],
 };
 
+async function checkUnobscured(chart) {
+  const blocker = await chart.evaluate(element => {
+    element.scrollIntoView({ block: 'center', behavior: 'instant' });
+    const box = element.getBoundingClientRect();
+    const hit = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2);
+    return element.contains(hit) ? '' : hit?.outerHTML.slice(0, 100) || 'outside viewport';
+  });
+  assert.equal(blocker, '', 'The chart is visible at its center when scrolled into view');
+}
+
 async function checkCharts(page) {
   const results = page.locator('#results > #full-cohort-results');
   assert.equal(await results.count(), 1, 'Full-cohort results in the main article');
@@ -21,6 +31,7 @@ async function checkCharts(page) {
     const graphic = figure.locator('svg');
     assert.equal(await graphic.count(), 1, `${id} has a static chart`);
     assert.equal(await graphic.isVisible(), true, id);
+    await checkUnobscured(graphic);
     const namedGraphic = figure.getByRole('img', { name: /\S/ }).or(figure.getByRole('group', { name: /\S/ }));
     assert.equal(await graphic.and(namedGraphic).count(), 1, `${id} has an accessible name`);
     assert.match(await figure.locator('figcaption').innerText(), /\S/, `${id} caption`);
@@ -48,6 +59,7 @@ async function checkCharts(page) {
     }).map(node => node.id || node.textContent.slice(0, 60)));
   assert.deepEqual(overflow, [], 'Results fit the viewport');
   assert.equal(await results.locator('#spatial-frame-figure .spatial-bar').count(), 3);
+  await checkUnobscured(results.locator('#spatial-frame-figure .spatial-directions'));
 }
 
 async function checkDownloads(page) {

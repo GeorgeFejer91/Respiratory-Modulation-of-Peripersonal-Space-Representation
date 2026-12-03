@@ -93,6 +93,7 @@ footer { padding: 24px; border-top: 1px solid #ccd5df; }
   main { margin-left: 0; }
   body > header { padding: 4px 16px; }
   .contents { top:0; width:auto; margin:0; padding:0 12px; background:#fff; border:1px solid #ccd5df; }
+  .contents:has(details[open]) { position: static; }
   .contents summary { min-height: 56px; padding-block: 14px; }
   .contents nav { overflow:visible; }
   .contents nav { padding-bottom: 8px; }
