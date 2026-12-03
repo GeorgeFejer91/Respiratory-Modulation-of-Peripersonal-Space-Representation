@@ -2,6 +2,21 @@
 
 ## Session checkpoint
 
+- Bayesian approximations (2026-12-03). The [supplement and full aggregate
+  outputs](../results/pps_replication/BAYESIAN.md) use the matched baseline
+  for the main RT contrasts, 42 records in 41 recording clusters, and the
+  independent 40-record sensitivity. At a 20 ms prior SD, BF₁₀ was 6,072 for
+  overall speeding, 5.38 for the fitted five-probe gradient and 1.39 for the
+  direct near–far contrast. The first-period between-group difference in
+  general speeding had BF₁₀ 17.86, with little evidence for near–far
+  modulation. The self-report direction among changers had BF₁₀ 24.57.
+  Tests of all four independent probe contrasts, timing and prior sensitivities,
+  conditional quantile contrasts and historical raw-RT BIC approximations
+  are reported separately. Counts, model fits, numerical integrals and the
+  prior-sensitivity figure were independently checked. The production build,
+  75 workbook tests and five native tests passed. The repository and remote
+  agreed at `0457878` on entry. The existing physiological, timing and
+  sigmoid-identification limits still apply. Author review remains open.
 - Living-paper Results (2026-12-03). The [current paper](../workbook/overview_assets/index.html)
   reports matched baseline-corrected RT for all 42 records, with 41 recording
   clusters for the main contrasts. Four [new vector figures and exact values](../workbook/paper_results/)

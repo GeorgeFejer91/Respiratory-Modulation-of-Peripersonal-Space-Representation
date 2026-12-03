@@ -34,3 +34,13 @@ After running the response and numerical stages, run
 `python workbook/paper_results/build_figures.py --source-dir .for-ai-local/pps-replication-full`
 to regenerate the published aggregate tables and vector figures from the native
 outputs. The site builds its inline figures directly from those tables.
+
+The [Bayesian supplement](../../../results/pps_replication/BAYESIAN.md) uses the
+same matched-baseline contrasts and both cohorts. From this directory, run
+`bayes_response.py`, `bayes_shape.py`, `bayes_period.py` and `bayes_secondary.py`
+with native Python. The last reads the checked aggregate `tail_contrast.csv`.
+`bayes_registered_context.py` refits the historical raw-RT comparisons.
+Run `plot_bayes_evidence.py` after `bayes_response.py` to reproduce the figure.
+Each script defaults to the public aggregate output directory
+`results/pps_replication/` and can be invoked from the repository root using its
+full relative path.
