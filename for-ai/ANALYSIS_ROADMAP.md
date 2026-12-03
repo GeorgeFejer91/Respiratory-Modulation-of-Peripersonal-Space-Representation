@@ -2,6 +2,19 @@
 
 ## Session checkpoint
 
+- Full-cohort literature interpretation (2026-12-03). The lab-local review in
+  `.for-ai-local/pps-replication-review/INTERPRETATION.md` maps the catalog's
+  RT methods to the saved analyses. With the pooled matched baseline, the
+  corrected five-probe means show increasing facilitation along the approach.
+  The exploratory adjusted linear model estimates −17.79 ms from far to near
+  (95% CI −32.17 to −3.41). The direct paired endpoint gives −13.80 ms
+  (−29.67 to +2.08). The three direct tests of near–far modulation by
+  condition, phase and their interaction give p = .572, .839 and .472.
+  Preserve the distinction between trajectory speeding and a localized
+  spatial boundary. Independent distance and timing variation, trial-linked
+  physiology and a visually matched synchrony control would discriminate
+  the remaining explanations. This review used existing fits. Local and remote
+  main matched at `d654333` at entry. The checkpoint is outside the Pages filter.
 - Main RT outcome (2026-12-03): the owner made
   [matched baseline correction](PROJECT.md#baseline-correction-for-main-rt-analyses)
   mandatory for every main RT analysis and its presentation. The current
