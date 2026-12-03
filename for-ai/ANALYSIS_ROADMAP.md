@@ -12,9 +12,12 @@
   matching available trials (six-pair Holm p = .455). All 40 quantile rows
   were independently reproduced. The living HTML moves earlier cohort and
   model details to supporting material. The production build and 75 workbook
-  tests passed. Main and remote matched at `43a59ae` at entry. The current
-  publication uses the Pages workflow; author review and the original
-  physiological/timing linkage limits remain open.
+  tests passed. [Pages run 47180468510](https://github.com/GeorgeFejer91/Respiratory-Modulation-of-Peripersonal-Space-Representation/actions/runs/47180468510)
+  built and deployed `3fcb4d9`. On the live paper, both focused browser checks
+  passed for all five figures, eight downloads and 42 inspectable marks,
+  including mobile access with JavaScript disabled. The two-page printable
+  Results extract is available locally at `.for-ai-local/Study-5-Results.pdf`.
+  Author review and the original physiological/timing linkage limits remain open.
 - Full-cohort literature interpretation (2026-12-03). The lab-local review in
   `.for-ai-local/pps-replication-review/INTERPRETATION.md` maps the catalog's
   RT methods to the saved analyses. With the pooled matched baseline, the
