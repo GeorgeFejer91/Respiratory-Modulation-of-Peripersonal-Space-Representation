@@ -14,9 +14,12 @@
   conditional quantile contrasts and historical raw-RT BIC approximations
   are reported separately. Counts, model fits, numerical integrals and the
   prior-sensitivity figure were independently checked. The production build,
-  75 workbook tests and five native tests passed. The repository and remote
-  agreed at `0457878` on entry. The existing physiological, timing and
-  sigmoid-identification limits still apply. Author review remains open.
+  75 workbook tests and five native tests passed. [Pages run 47210124810](https://github.com/GeorgeFejer91/Respiratory-Modulation-of-Peripersonal-Space-Representation/actions/runs/47210124810)
+  built and deployed source `dd5ff4a` from `main`. The live overview browser
+  gate passed. The six Bayes factors and supplement link were verified on the
+  live paper, and all eight public supplement files matched their committed
+  bytes. The existing physiological, timing and sigmoid-identification
+  limits still apply. Author review remains open.
 - Living-paper Results (2026-12-03). The [current paper](../workbook/overview_assets/index.html)
   reports matched baseline-corrected RT for all 42 records, with 41 recording
   clusters for the main contrasts. Four [new vector figures and exact values](../workbook/paper_results/)
