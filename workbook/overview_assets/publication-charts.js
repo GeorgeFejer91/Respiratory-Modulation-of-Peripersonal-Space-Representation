@@ -74,6 +74,13 @@ function blocks(host,data){
 }
 const renderers={soa,blocks};
 if(typeof document!=='undefined'){
+  for(const svg of document.querySelectorAll('#full-cohort-results .paper-plot svg')){
+    // Expose the buttons to assistive technology after enhancing the static image.
+    svg.setAttribute('role','group');
+    enablePointInspection(svg);
+    document.fonts.ready.then(()=>measureText(svg));
+    svg.closest('figure').dataset.interactive='ready';
+  }
   const response=await fetch('publication-data.json');if(!response.ok)throw new Error('Chart data unavailable');const data=await response.json();
   for(const host of document.querySelectorAll('[data-plot]')){
     if(host.dataset.plot==='phase'){const {mountPhaseExplorer}=await import('./phase-explorer.js');mountPhaseExplorer(host,data,measureText);continue;}

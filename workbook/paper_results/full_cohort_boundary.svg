@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 299" width="360" height="299" role="img" aria-labelledby="study5-boundary-title study5-boundary-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="study5-boundary-title">Held-out prediction of sigmoid models relative to a linear model</title>
+  <desc id="study5-boundary-desc">Three sigmoid models were compared against a linear trajectory on each of two nominal distance axes. Positive log-score differences favor the sigmoid. All six paired 95% intervals include zero. They treat 42 records as separate.</desc>
+  <rect x="0" y="0" width="360" height="299" fill="white" />
+  <circle cx="12" cy="20" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  <text x="24" y="24" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Registered axis</text>
+  <polygon points="181,15.2 185.8,20 181,24.8 176.2,20" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  <text x="193" y="24" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Trajectory axis</text>
+  <line x1="18.0" y1="42" x2="18.0" y2="242" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="18.0" y="261" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−0.04</text>
+  <line x1="99.5" y1="42" x2="99.5" y2="242" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="99.5" y="261" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−0.02</text>
+  <line x1="181.0" y1="42" x2="181.0" y2="242" stroke="#42505f" stroke-width="1.1" />
+  <text x="181.0" y="261" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">0</text>
+  <line x1="262.5" y1="42" x2="262.5" y2="242" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="262.5" y="261" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">0.02</text>
+  <line x1="344.0" y1="42" x2="344.0" y2="242" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="344.0" y="261" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">0.04</text>
+  <text x="180" y="285" font-size="15" font-weight="400" fill="#202b35" text-anchor="middle">Sigmoid minus linear (nats per AT bin)</text>
+  <rect x="5" y="39" width="346" height="20" fill="white" />
+  <text x="8" y="55" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Varying midpoint</text>
+  <g data-estimate="0.0004895356139636355" data-ci-low="-0.016219485967934388" data-ci-high="0.01719855719586166" data-point-detail="{&quot;Nominal axis&quot;: &quot;Registered&quot;, &quot;Sigmoid&quot;: &quot;Varying midpoint&quot;, &quot;Measure&quot;: &quot;Held-out log-score difference versus linear&quot;, &quot;Quadrature nodes&quot;: &quot;21&quot;, &quot;Estimate (nats per AT bin)&quot;: &quot;0.0004895356139636355&quot;, &quot;95% CI low (nats per AT bin)&quot;: &quot;-0.016219485967934388&quot;, &quot;95% CI high (nats per AT bin)&quot;: &quot;0.01719855719586166&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Interval&quot;: &quot;Paired across provisional records treated as separate&quot;, &quot;p&quot;: &quot;0.9531058555832439&quot;}">
+    <title>0.00049 nats per AT bin, 95% CI -0.0162 to 0.0172</title>
+    <line x1="114.90559468066738" y1="72" x2="251.08412057313626" y2="72" stroke="#175d80" stroke-width="2" />
+    <line x1="114.90559468066738" y1="68.5" x2="114.90559468066738" y2="75.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="251.08412057313626" y1="68.5" x2="251.08412057313626" y2="75.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="182.99485762690182" cy="72" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <g data-estimate="0.004290507094848828" data-ci-low="-0.015428031761335056" data-ci-high="0.024009045951032714" data-point-detail="{&quot;Nominal axis&quot;: &quot;Trajectory&quot;, &quot;Sigmoid&quot;: &quot;Varying midpoint&quot;, &quot;Measure&quot;: &quot;Held-out log-score difference versus linear&quot;, &quot;Quadrature nodes&quot;: &quot;21&quot;, &quot;Estimate (nats per AT bin)&quot;: &quot;0.004290507094848828&quot;, &quot;95% CI low (nats per AT bin)&quot;: &quot;-0.015428031761335056&quot;, &quot;95% CI high (nats per AT bin)&quot;: &quot;0.024009045951032714&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Interval&quot;: &quot;Paired across provisional records treated as separate&quot;, &quot;p&quot;: &quot;0.6626597612696162&quot;}">
+    <title>0.00429 nats per AT bin, 95% CI -0.0154 to 0.024</title>
+    <line x1="118.13077057255965" y1="85" x2="278.8368622504583" y2="85" stroke="#9b462e" stroke-width="2" />
+    <line x1="118.13077057255965" y1="81.5" x2="118.13077057255965" y2="88.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="278.8368622504583" y1="81.5" x2="278.8368622504583" y2="88.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="198.483816411509,80.2 203.283816411509,85 198.483816411509,89.8 193.68381641150899,85" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <rect x="5" y="103" width="346" height="20" fill="white" />
+  <text x="8" y="119" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Varying sharpness</text>
+  <g data-estimate="0.00434363955624362" data-ci-low="-0.015702436468392856" data-ci-high="0.024389715580880097" data-point-detail="{&quot;Nominal axis&quot;: &quot;Registered&quot;, &quot;Sigmoid&quot;: &quot;Varying sharpness&quot;, &quot;Measure&quot;: &quot;Held-out log-score difference versus linear&quot;, &quot;Quadrature nodes&quot;: &quot;21&quot;, &quot;Estimate (nats per AT bin)&quot;: &quot;0.00434363955624362&quot;, &quot;95% CI low (nats per AT bin)&quot;: &quot;-0.015702436468392856&quot;, &quot;95% CI high (nats per AT bin)&quot;: &quot;0.024389715580880097&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Interval&quot;: &quot;Paired across provisional records treated as separate&quot;, &quot;p&quot;: &quot;0.6639730826418795&quot;}">
+    <title>0.00434 nats per AT bin, 95% CI -0.0157 to 0.0244</title>
+    <line x1="117.01257139129912" y1="136" x2="280.38809099208635" y2="136" stroke="#175d80" stroke-width="2" />
+    <line x1="117.01257139129912" y1="132.5" x2="117.01257139129912" y2="139.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="280.38809099208635" y1="132.5" x2="280.38809099208635" y2="139.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="198.70033119169275" cy="136" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <g data-estimate="0.003221107654915032" data-ci-low="-0.014802718389066608" data-ci-high="0.021244933698896674" data-point-detail="{&quot;Nominal axis&quot;: &quot;Trajectory&quot;, &quot;Sigmoid&quot;: &quot;Varying sharpness&quot;, &quot;Measure&quot;: &quot;Held-out log-score difference versus linear&quot;, &quot;Quadrature nodes&quot;: &quot;21&quot;, &quot;Estimate (nats per AT bin)&quot;: &quot;0.003221107654915032&quot;, &quot;95% CI low (nats per AT bin)&quot;: &quot;-0.014802718389066608&quot;, &quot;95% CI high (nats per AT bin)&quot;: &quot;0.021244933698896674&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Interval&quot;: &quot;Paired across provisional records treated as separate&quot;, &quot;p&quot;: &quot;0.720012340805068&quot;}">
+    <title>0.00322 nats per AT bin, 95% CI -0.0148 to 0.0212</title>
+    <line x1="120.67892256455357" y1="149" x2="267.573104823004" y2="149" stroke="#9b462e" stroke-width="2" />
+    <line x1="120.67892256455357" y1="145.5" x2="120.67892256455357" y2="152.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="267.573104823004" y1="145.5" x2="267.573104823004" y2="152.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="194.12601369377876,144.2 198.92601369377877,149 194.12601369377876,153.8 189.32601369377875,149" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <rect x="5" y="167" width="346" height="20" fill="white" />
+  <text x="8" y="183" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Varying midpoint and sharpness</text>
+  <g data-estimate="0.0003884320725926454" data-ci-low="-0.018570864386031016" data-ci-high="0.019347728531216305" data-point-detail="{&quot;Nominal axis&quot;: &quot;Registered&quot;, &quot;Sigmoid&quot;: &quot;Varying midpoint and sharpness&quot;, &quot;Measure&quot;: &quot;Held-out log-score difference versus linear&quot;, &quot;Quadrature nodes&quot;: &quot;21&quot;, &quot;Estimate (nats per AT bin)&quot;: &quot;0.0003884320725926454&quot;, &quot;95% CI low (nats per AT bin)&quot;: &quot;-0.018570864386031016&quot;, &quot;95% CI high (nats per AT bin)&quot;: &quot;0.019347728531216305&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Interval&quot;: &quot;Paired across provisional records treated as separate&quot;, &quot;p&quot;: &quot;0.9671972088730327&quot;}">
+    <title>0.000388 nats per AT bin, 95% CI -0.0186 to 0.0193</title>
+    <line x1="105.32372762692361" y1="200" x2="259.84199376470644" y2="200" stroke="#175d80" stroke-width="2" />
+    <line x1="105.32372762692361" y1="196.5" x2="105.32372762692361" y2="203.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="259.84199376470644" y1="196.5" x2="259.84199376470644" y2="203.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="182.58286069581504" cy="200" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <g data-estimate="-0.0035255797676301804" data-ci-low="-0.020206658886091113" data-ci-high="0.013155499350830753" data-point-detail="{&quot;Nominal axis&quot;: &quot;Trajectory&quot;, &quot;Sigmoid&quot;: &quot;Varying midpoint and sharpness&quot;, &quot;Measure&quot;: &quot;Held-out log-score difference versus linear&quot;, &quot;Quadrature nodes&quot;: &quot;21&quot;, &quot;Estimate (nats per AT bin)&quot;: &quot;-0.0035255797676301804&quot;, &quot;95% CI low (nats per AT bin)&quot;: &quot;-0.020206658886091113&quot;, &quot;95% CI high (nats per AT bin)&quot;: &quot;0.013155499350830753&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Interval&quot;: &quot;Paired across provisional records treated as separate&quot;, &quot;p&quot;: &quot;0.6717332656598815&quot;}">
+    <title>-0.00353 nats per AT bin, 95% CI -0.0202 to 0.0132</title>
+    <line x1="98.65786503917872" y1="213" x2="234.60865985463533" y2="213" stroke="#9b462e" stroke-width="2" />
+    <line x1="98.65786503917872" y1="209.5" x2="98.65786503917872" y2="216.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="234.60865985463533" y1="209.5" x2="234.60865985463533" y2="216.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="166.633262446907,208.2 171.433262446907,213 166.633262446907,217.8 161.83326244690699,213" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 400" width="360" height="400" role="img" aria-labelledby="study5-contrasts-title study5-contrasts-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="study5-contrasts-title">Main response and near–far contrasts</title>
+  <desc id="study5-contrasts-desc">Effects on corrected reaction times in milliseconds with pointwise 95% recording-cluster intervals. The first three rows describe overall response and the near–far trajectory. The last three are differences in the observed near–far gap.</desc>
+  <rect x="0" y="0" width="360" height="400" fill="white" />
+  <line x1="18.0" y1="30" x2="18.0" y2="349" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="18.0" y="368" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−40</text>
+  <line x1="99.5" y1="30" x2="99.5" y2="349" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="99.5" y="368" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−20</text>
+  <line x1="181.0" y1="30" x2="181.0" y2="349" stroke="#42505f" stroke-width="1.1" />
+  <text x="181.0" y="368" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">0</text>
+  <line x1="262.5" y1="30" x2="262.5" y2="349" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="262.5" y="368" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">20</text>
+  <line x1="344.0" y1="30" x2="344.0" y2="349" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="344.0" y="368" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">40</text>
+  <text x="180" y="392" font-size="15" font-weight="400" fill="#202b35" text-anchor="middle">Difference in corrected RT (ms)</text>
+  <text x="8" y="21" font-size="15" font-weight="700" fill="#202b35" text-anchor="start">Response and trajectory</text>
+  <rect x="5" y="28" width="346" height="20" fill="white" />
+  <text x="8" y="44" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Overall AT minus baseline</text>
+  <g data-estimate="-18.813182545086185" data-ci-low="-27.01268248561655" data-ci-high="-10.613682604555821" data-point-detail="{&quot;Contrast&quot;: &quot;Overall AT minus baseline&quot;, &quot;Estimate (ms)&quot;: &quot;-18.813182545086185&quot;, &quot;95% CI low (ms)&quot;: &quot;-27.01268248561655&quot;, &quot;95% CI high (ms)&quot;: &quot;-10.613682604555821&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;3.732645359198981e-05&quot;}">
+    <title>-18.8 ms, 95% CI -27 to -10.6</title>
+    <line x1="70.92331887111256" y1="61" x2="137.74924338643504" y2="61" stroke="#175d80" stroke-width="2" />
+    <line x1="70.92331887111256" y1="57.5" x2="70.92331887111256" y2="64.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="137.74924338643504" y1="57.5" x2="137.74924338643504" y2="64.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="104.33628112877379" cy="61" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="77" width="346" height="20" fill="white" />
+  <text x="8" y="93" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Near minus far</text>
+  <g data-estimate="-13.796901793882293" data-ci-low="-29.671327056715995" data-ci-high="2.077523468951407" data-point-detail="{&quot;Contrast&quot;: &quot;Near minus far&quot;, &quot;Estimate (ms)&quot;: &quot;-13.796901793882293&quot;, &quot;95% CI low (ms)&quot;: &quot;-29.671327056715995&quot;, &quot;95% CI high (ms)&quot;: &quot;2.077523468951407&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.08664448468155468&quot;}">
+    <title>-13.8 ms, 95% CI -29.7 to 2.08</title>
+    <line x1="60.08934224388232" y1="110" x2="189.46590813597697" y2="110" stroke="#175d80" stroke-width="2" />
+    <line x1="60.08934224388232" y1="106.5" x2="60.08934224388232" y2="113.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="189.46590813597697" y1="106.5" x2="189.46590813597697" y2="113.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="124.77762518992965" cy="110" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="126" width="346" height="20" fill="white" />
+  <text x="8" y="142" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Near minus far, linear model</text>
+  <g data-estimate="-17.790518829801044" data-ci-low="-32.1680514517401" data-ci-high="-3.4129862078619944" data-point-detail="{&quot;Contrast&quot;: &quot;Near minus far, linear model&quot;, &quot;Estimate (ms)&quot;: &quot;-17.790518829801044&quot;, &quot;95% CI low (ms)&quot;: &quot;-32.1680514517401&quot;, &quot;95% CI high (ms)&quot;: &quot;-3.4129862078619944&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.016586226675474745&quot;}">
+    <title>-17.8 ms, 95% CI -32.2 to -3.41</title>
+    <line x1="49.91519033415911" y1="159" x2="167.0920812029624" y2="159" stroke="#175d80" stroke-width="2" />
+    <line x1="49.91519033415911" y1="155.5" x2="49.91519033415911" y2="162.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="167.0920812029624" y1="155.5" x2="167.0920812029624" y2="162.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="108.50363576856074" cy="159" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="172" width="346" height="20" fill="white" />
+  <text x="8" y="188" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Effects on the observed near–far gap</text>
+  <rect x="5" y="198" width="346" height="20" fill="white" />
+  <text x="8" y="214" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Viscereality minus Control</text>
+  <g data-estimate="5.119338703467456" data-ci-low="-13.038666029408638" data-ci-high="23.27734343634355" data-point-detail="{&quot;Contrast&quot;: &quot;Viscereality minus Control&quot;, &quot;Outcome&quot;: &quot;Near minus far corrected RT&quot;, &quot;Estimate (ms)&quot;: &quot;5.119338703467456&quot;, &quot;95% CI low (ms)&quot;: &quot;-13.038666029408638&quot;, &quot;95% CI high (ms)&quot;: &quot;23.27734343634355&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.571994764834793&quot;}">
+    <title>5.12 ms, 95% CI -13 to 23.3</title>
+    <line x1="127.86743593015981" y1="231" x2="275.8551745031" y2="231" stroke="#9b462e" stroke-width="2" />
+    <line x1="127.86743593015981" y1="227.5" x2="127.86743593015981" y2="234.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="275.8551745031" y1="227.5" x2="275.8551745031" y2="234.5" stroke="#9b462e" stroke-width="1.5" />
+    <circle cx="201.8613052166299" cy="231" r="4" fill="#9b462e" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="247" width="346" height="20" fill="white" />
+  <text x="8" y="263" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Post-inhale minus post-exhale</text>
+  <g data-estimate="-2.250207662000051" data-ci-low="-24.4739728138682" data-ci-high="19.9735574898681" data-point-detail="{&quot;Contrast&quot;: &quot;Post-inhale minus post-exhale&quot;, &quot;Outcome&quot;: &quot;Near minus far corrected RT&quot;, &quot;Estimate (ms)&quot;: &quot;-2.250207662000051&quot;, &quot;95% CI low (ms)&quot;: &quot;-24.4739728138682&quot;, &quot;95% CI high (ms)&quot;: &quot;19.9735574898681&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.8388922655099209&quot;}">
+    <title>-2.25 ms, 95% CI -24.5 to 20</title>
+    <line x1="81.26856078348708" y1="280" x2="262.3922467712125" y2="280" stroke="#9b462e" stroke-width="2" />
+    <line x1="81.26856078348708" y1="276.5" x2="81.26856078348708" y2="283.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="262.3922467712125" y1="276.5" x2="262.3922467712125" y2="283.5" stroke="#9b462e" stroke-width="1.5" />
+    <circle cx="171.83040377734977" cy="280" r="4" fill="#9b462e" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="296" width="346" height="20" fill="white" />
+  <text x="8" y="312" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Condition × hold</text>
+  <g data-estimate="8.477102709612334" data-ci-low="-15.11917983973205" data-ci-high="32.07338525895672" data-point-detail="{&quot;Contrast&quot;: &quot;Condition × hold&quot;, &quot;Outcome&quot;: &quot;Near minus far corrected RT&quot;, &quot;Estimate (ms)&quot;: &quot;8.477102709612334&quot;, &quot;95% CI low (ms)&quot;: &quot;-15.11917983973205&quot;, &quot;95% CI high (ms)&quot;: &quot;32.07338525895672&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.4720152122781191&quot;}">
+    <title>8.48 ms, 95% CI -15.1 to 32.1</title>
+    <line x1="119.3893421530919" y1="329" x2="311.69904493024865" y2="329" stroke="#9b462e" stroke-width="2" />
+    <line x1="119.3893421530919" y1="325.5" x2="119.3893421530919" y2="332.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="311.69904493024865" y1="325.5" x2="311.69904493024865" y2="332.5" stroke="#9b462e" stroke-width="1.5" />
+    <circle cx="215.54419354167027" cy="329" r="4" fill="#9b462e" stroke="white" stroke-width="1" />
+  </g>
+</svg>

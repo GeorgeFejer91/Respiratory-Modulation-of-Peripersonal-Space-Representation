@@ -24,3 +24,13 @@ stage failures. Bayesian diagnostics and attempts are written separately. A
 convergence flag applies to sampling and the held-probe or predictive checks
 address distinct scientific requirements. The analysis does not read the private
 master catalog or write results into the website or manuscript.
+
+The living paper uses aggregate figure tables derived from the native batch.
+For its exploratory distribution check, reproduce all four percentiles and six
+paired differences in each cohort using
+`python for-ai/orchestration/pps_replication/tail_contrast.py`.
+The observed-count and equal-count estimators are defined in the script.
+After running the response and numerical stages, run
+`python workbook/paper_results/build_figures.py --source-dir .for-ai-local/pps-replication-full`
+to regenerate the published aggregate tables and vector figures from the native
+outputs. The site builds its inline figures directly from those tables.

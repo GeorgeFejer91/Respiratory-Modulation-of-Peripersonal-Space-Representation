@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" width="360" height="390" role="img" aria-labelledby="study5-quantiles-title study5-quantiles-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="study5-quantiles-title">Tactile RT differences across response quantiles</title>
+  <desc id="study5-quantiles-desc">Audio–tactile minus tactile-only latency at four within-record quantiles, plus a paired contrast of the 90th minus 25th percentile difference. Filled circles use observed trial counts. Open diamonds equalize counts. Pointwise 95% recording-cluster intervals.</desc>
+  <rect x="0" y="0" width="360" height="390" fill="white" />
+  <circle cx="12" cy="19" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  <text x="24" y="23" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Observed counts</text>
+  <polygon points="182,14.2 186.8,19 182,23.8 177.2,19" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  <text x="194" y="23" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">Equal counts</text>
+  <line x1="18.0" y1="36" x2="18.0" y2="335" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="18.0" y="354" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−60</text>
+  <line x1="99.5" y1="36" x2="99.5" y2="335" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="99.5" y="354" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−40</text>
+  <line x1="181.0" y1="36" x2="181.0" y2="335" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="181.0" y="354" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">−20</text>
+  <line x1="262.5" y1="36" x2="262.5" y2="335" stroke="#42505f" stroke-width="1.1" />
+  <text x="262.5" y="354" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">0</text>
+  <line x1="344.0" y1="36" x2="344.0" y2="335" stroke="#d4dbe0" stroke-width="0.7" />
+  <text x="344.0" y="354" font-size="14" font-weight="400" fill="#42505f" text-anchor="middle">20</text>
+  <text x="180" y="378" font-size="15" font-weight="400" fill="#202b35" text-anchor="middle">AT minus baseline quantile (ms)</text>
+  <rect x="5" y="36" width="346" height="20" fill="white" />
+  <text x="8" y="52" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">25th percentile</text>
+  <g data-estimate="-15.949504508015153" data-ci-low="-22.816180435040113" data-ci-high="-9.082828580990192" data-point-detail="{&quot;Quantile&quot;: &quot;25th percentile&quot;, &quot;Trial counts&quot;: &quot;equal counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-15.949504508015153&quot;, &quot;95% CI low (ms)&quot;: &quot;-22.816180435040113&quot;, &quot;95% CI high (ms)&quot;: &quot;-9.082828580990192&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;3.118033056383453e-05&quot;}">
+    <title>-15.9 ms, 95% CI -22.8 to -9.08</title>
+    <line x1="169.52406472721154" y1="80" x2="225.48747353246495" y2="80" stroke="#9b462e" stroke-width="2" />
+    <line x1="169.52406472721154" y1="76.5" x2="169.52406472721154" y2="83.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="225.48747353246495" y1="76.5" x2="225.48747353246495" y2="83.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="197.50576912983826,75.2 202.30576912983827,80 197.50576912983826,84.8 192.70576912983825,80" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <g data-estimate="-10.698024569584819" data-ci-low="-18.07344258594687" data-ci-high="-3.322606553222764" data-point-detail="{&quot;Quantile&quot;: &quot;25th percentile&quot;, &quot;Trial counts&quot;: &quot;observed counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-10.698024569584819&quot;, &quot;95% CI low (ms)&quot;: &quot;-18.07344258594687&quot;, &quot;95% CI high (ms)&quot;: &quot;-3.322606553222764&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.005553487966692938&quot;}">
+    <title>-10.7 ms, 95% CI -18.1 to -3.32</title>
+    <line x1="188.8507214622665" y1="67" x2="248.96037829561723" y2="67" stroke="#175d80" stroke-width="2" />
+    <line x1="188.8507214622665" y1="63.5" x2="188.8507214622665" y2="70.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="248.96037829561723" y1="63.5" x2="248.96037829561723" y2="70.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="218.90554987894186" cy="67" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="92" width="346" height="20" fill="white" />
+  <text x="8" y="108" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">50th percentile</text>
+  <g data-estimate="-20.336412603539344" data-ci-low="-28.926077867161894" data-ci-high="-11.746747339916793" data-point-detail="{&quot;Quantile&quot;: &quot;50th percentile&quot;, &quot;Trial counts&quot;: &quot;equal counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-20.336412603539344&quot;, &quot;95% CI low (ms)&quot;: &quot;-28.926077867161894&quot;, &quot;95% CI high (ms)&quot;: &quot;-11.746747339916793&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;2.3431577276340187e-05&quot;}">
+    <title>-20.3 ms, 95% CI -28.9 to -11.7</title>
+    <line x1="144.62623269131527" y1="136" x2="214.63200458983906" y2="136" stroke="#9b462e" stroke-width="2" />
+    <line x1="144.62623269131527" y1="132.5" x2="144.62623269131527" y2="139.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="214.63200458983906" y1="132.5" x2="214.63200458983906" y2="139.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="179.62911864057716,131.2 184.42911864057717,136 179.62911864057716,140.8 174.82911864057715,136" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <g data-estimate="-16.01656409077583" data-ci-low="-24.735532503924944" data-ci-high="-7.297595677626715" data-point-detail="{&quot;Quantile&quot;: &quot;50th percentile&quot;, &quot;Trial counts&quot;: &quot;observed counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-16.01656409077583&quot;, &quot;95% CI low (ms)&quot;: &quot;-24.735532503924944&quot;, &quot;95% CI high (ms)&quot;: &quot;-7.297595677626715&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.0006248805496753186&quot;}">
+    <title>-16 ms, 95% CI -24.7 to -7.3</title>
+    <line x1="161.70270504650586" y1="123" x2="232.76229761367114" y2="123" stroke="#175d80" stroke-width="2" />
+    <line x1="161.70270504650586" y1="119.5" x2="161.70270504650586" y2="126.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="232.76229761367114" y1="119.5" x2="232.76229761367114" y2="126.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="197.2325013300885" cy="123" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="148" width="346" height="20" fill="white" />
+  <text x="8" y="164" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">75th percentile</text>
+  <g data-estimate="-25.16651507326165" data-ci-low="-36.89424044104238" data-ci-high="-13.438789705480922" data-point-detail="{&quot;Quantile&quot;: &quot;75th percentile&quot;, &quot;Trial counts&quot;: &quot;equal counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-25.16651507326165&quot;, &quot;95% CI low (ms)&quot;: &quot;-36.89424044104238&quot;, &quot;95% CI high (ms)&quot;: &quot;-13.438789705480922&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;9.508729796074083e-05&quot;}">
+    <title>-25.2 ms, 95% CI -36.9 to -13.4</title>
+    <line x1="112.15597020275231" y1="192" x2="207.73693195016523" y2="192" stroke="#9b462e" stroke-width="2" />
+    <line x1="112.15597020275231" y1="188.5" x2="112.15597020275231" y2="195.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="207.73693195016523" y1="188.5" x2="207.73693195016523" y2="195.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="159.9464510764588,187.2 164.7464510764588,192 159.9464510764588,196.8 155.1464510764588,192" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <g data-estimate="-28.740361830304497" data-ci-low="-40.97245878788982" data-ci-high="-16.508264872719174" data-point-detail="{&quot;Quantile&quot;: &quot;75th percentile&quot;, &quot;Trial counts&quot;: &quot;observed counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-28.740361830304497&quot;, &quot;95% CI low (ms)&quot;: &quot;-40.97245878788982&quot;, &quot;95% CI high (ms)&quot;: &quot;-16.508264872719174&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;2.6278135141637072e-05&quot;}">
+    <title>-28.7 ms, 95% CI -41 to -16.5</title>
+    <line x1="95.53723043934897" y1="179" x2="195.22882064366937" y2="179" stroke="#175d80" stroke-width="2" />
+    <line x1="95.53723043934897" y1="175.5" x2="95.53723043934897" y2="182.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="195.22882064366937" y1="175.5" x2="195.22882064366937" y2="182.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="145.38302554150917" cy="179" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="204" width="346" height="20" fill="white" />
+  <text x="8" y="220" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">90th percentile</text>
+  <g data-estimate="-23.74919856632824" data-ci-low="-37.2442763881677" data-ci-high="-10.254120744488779" data-point-detail="{&quot;Quantile&quot;: &quot;90th percentile&quot;, &quot;Trial counts&quot;: &quot;equal counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-23.74919856632824&quot;, &quot;95% CI low (ms)&quot;: &quot;-37.2442763881677&quot;, &quot;95% CI high (ms)&quot;: &quot;-10.254120744488779&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.000983400086312595&quot;}">
+    <title>-23.7 ms, 95% CI -37.2 to -10.3</title>
+    <line x1="110.72957371821663" y1="248" x2="220.71445796620822" y2="248" stroke="#9b462e" stroke-width="2" />
+    <line x1="110.72957371821663" y1="244.5" x2="110.72957371821663" y2="251.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="220.71445796620822" y1="244.5" x2="220.71445796620822" y2="251.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="165.72201584221244,243.2 170.52201584221245,248 165.72201584221244,252.8 160.92201584221243,248" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <g data-estimate="-44.57905208089004" data-ci-low="-59.82618535237591" data-ci-high="-29.331918809404165" data-point-detail="{&quot;Quantile&quot;: &quot;90th percentile&quot;, &quot;Trial counts&quot;: &quot;observed counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-44.57905208089004&quot;, &quot;95% CI low (ms)&quot;: &quot;-59.82618535237591&quot;, &quot;95% CI high (ms)&quot;: &quot;-29.331918809404165&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;6.342643947675715e-07&quot;}">
+    <title>-44.6 ms, 95% CI -59.8 to -29.3</title>
+    <line x1="18.708294689068172" y1="235" x2="142.972430851678" y2="235" stroke="#175d80" stroke-width="2" />
+    <line x1="18.708294689068172" y1="231.5" x2="18.708294689068172" y2="238.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="142.972430851678" y1="231.5" x2="142.972430851678" y2="238.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="80.8403627703731" cy="235" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+  <rect x="5" y="260" width="346" height="20" fill="white" />
+  <text x="8" y="276" font-size="15" font-weight="400" fill="#202b35" text-anchor="start">90th minus 25th</text>
+  <g data-estimate="-7.7996940583130865" data-ci-low="-18.587991272573134" data-ci-high="2.9886031559469615" data-point-detail="{&quot;Quantile&quot;: &quot;90th minus 25th&quot;, &quot;Trial counts&quot;: &quot;equal counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-7.7996940583130865&quot;, &quot;95% CI low (ms)&quot;: &quot;-18.587991272573134&quot;, &quot;95% CI high (ms)&quot;: &quot;2.9886031559469615&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;0.15177447934770727&quot;, &quot;Holm-adjusted p&quot;: &quot;0.4553234380431218&quot;}">
+    <title>-7.8 ms, 95% CI -18.6 to 2.99</title>
+    <line x1="186.75393556426448" y1="304" x2="274.67855786048386" y2="304" stroke="#9b462e" stroke-width="2" />
+    <line x1="186.75393556426448" y1="300.5" x2="186.75393556426448" y2="307.5" stroke="#9b462e" stroke-width="1.5" />
+    <line x1="274.67855786048386" y1="300.5" x2="274.67855786048386" y2="307.5" stroke="#9b462e" stroke-width="1.5" />
+    <polygon points="230.7162467123742,299.2 235.5162467123742,304 230.7162467123742,308.8 225.91624671237417,304" fill="white" stroke="#9b462e" stroke-width="1.8" />
+  </g>
+  <g data-estimate="-33.88102751130522" data-ci-low="-47.501642976875466" data-ci-high="-20.260412045734974" data-point-detail="{&quot;Quantile&quot;: &quot;90th minus 25th&quot;, &quot;Trial counts&quot;: &quot;observed counts&quot;, &quot;Measure&quot;: &quot;Audio–tactile minus matched tactile-only quantile&quot;, &quot;Estimate (ms)&quot;: &quot;-33.88102751130522&quot;, &quot;95% CI low (ms)&quot;: &quot;-47.501642976875466&quot;, &quot;95% CI high (ms)&quot;: &quot;-20.260412045734974&quot;, &quot;Records&quot;: &quot;42&quot;, &quot;Recording clusters&quot;: &quot;41&quot;, &quot;p&quot;: &quot;1.0850022184106351e-05&quot;, &quot;Holm-adjusted p&quot;: &quot;6.510013310463811e-05&quot;}">
+    <title>-33.9 ms, 95% CI -47.5 to -20.3</title>
+    <line x1="68.93080486923247" y1="291" x2="179.93882091362997" y2="291" stroke="#175d80" stroke-width="2" />
+    <line x1="68.93080486923247" y1="287.5" x2="68.93080486923247" y2="294.5" stroke="#175d80" stroke-width="1.5" />
+    <line x1="179.93882091362997" y1="287.5" x2="179.93882091362997" y2="294.5" stroke="#175d80" stroke-width="1.5" />
+    <circle cx="124.43481289143124" cy="291" r="4" fill="#175d80" stroke="white" stroke-width="1" />
+  </g>
+</svg>

@@ -58,10 +58,10 @@ async function checkQuestionnaireDetails(page, base) {
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(base);
     await page.waitForFunction(() => document.querySelector('header [data-measure]').dataset.fit === 'fit');
-    const paperSections = ['abstract', 'introduction', 'methods', 'results', 'discussion', 'reproducibility', 'references'];
+    const paperSections = ['abstract', 'introduction', 'methods', 'results', 'discussion', 'supporting-analyses', 'reproducibility', 'references'];
     assert.deepEqual(await page.locator('main > section').evaluateAll(sections => sections.map(section => section.id)),
       paperSections, 'The live overview has the full article in reading order');
-    assert.deepEqual(await page.locator('#results > section').evaluateAll(sections => sections.map(section => section.id)),
+    assert.deepEqual(await page.locator('#supporting-analyses > section').evaluateAll(sections => sections.map(section => section.id)),
       ['baseline', 'phase', 'blocks', 'shape', 'parameters', 'effects', 'sensitivity', 'averages', 'questionnaires', 'data']);
     assert.equal(await page.locator('.article-header a[href="https://aspredicted.org/az9f89.pdf"]').count(), 1);
     assert.match(await page.locator('.article-header').innerText(), /BIAL Foundation/);
@@ -74,14 +74,16 @@ async function checkQuestionnaireDetails(page, base) {
     assert.deepEqual(await spatialFigure.getByRole('listitem').allTextContents(),
       ['More spatially extended (22)', 'Same category (13)', 'Less spatially extended (6)']);
     assert.match(await page.locator('#spatial-frame').innerText(), /exact 95% CI 59.0%–91.7%.*p = 0.00372/);
-    assert.match(await page.locator('#spatial-frame').innerText(), /Spearman ρ = 0.376/);
+    await page.locator('#spatial-frame details summary').click();
+    assert.match(await page.locator('#spatial-frame details').innerText(), /Spearman ρ = 0.376/);
+    await page.locator('#spatial-frame details summary').click();
     await page.waitForFunction(() => [...document.querySelectorAll('#spatial-frame [data-measure]')]
       .every(label => Number(label.dataset.naturalWidth) > 0));
     assert(await spatialFigure.locator('.spatial-bar').evaluateAll(bars => bars.every(bar => {
       const count = Number(bar.closest('li').dataset.count);
       return Math.abs(bar.getBoundingClientRect().width - bar.parentElement.clientWidth * count / 41) < 1;
     })), 'Bar widths reproduce the plotted counts on a shared 0–41 scale');
-    const spatialResize = spatialFigure.getByRole('separator', { name: /^Figure 4 width/ });
+    const spatialResize = spatialFigure.getByRole('separator', { name: /^Figure 5\. width/ });
     const originalWidth = await spatialResize.getAttribute('aria-valuenow');
     await spatialResize.press('ArrowLeft');
     await page.waitForFunction(original => Number(document.querySelector('#spatial-frame-figure [role="separator"]').getAttribute('aria-valuenow')) < Number(original), originalWidth);

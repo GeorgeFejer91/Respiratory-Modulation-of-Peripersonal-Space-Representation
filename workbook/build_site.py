@@ -127,6 +127,45 @@ th{background:#edf3f8}code{overflow-wrap:anywhere}nav{font-size:15px}:focus-visi
         manuscript_updated=False), indent=2)+"\n")
 
 
+def render_paper_figures(overview, workbook, destination, allowed):
+    """Render the full-cohort plots from the same tables offered for download."""
+    from paper_results.build_figures import render_figure
+
+    captions = (
+        ("trajectories", "trajectory", "Corrected RT along the looming trajectory",
+         "Each point is a mean within an intervention and an instructed breath hold. Negative values indicate faster sound-paired responses. Intervals are pointwise 95% recording-cluster confidence intervals."),
+        ("contrasts", "contrasts", "Overall facilitation and paired near–far contrasts",
+         "Near minus far compares corrected RT at nominal 10 and 100 cm. The lower three rows show changes in this contrast. Intervals are pointwise 95% recording-cluster confidence intervals."),
+        ("boundary", "boundary", "Prediction at withheld probes",
+         "Positive differences in log predictive density favour the sigmoid over a straight line. Intervals are paired 95% confidence intervals conditional on the 42 records. The two mappings assign different nominal distances to the same five probes."),
+        ("quantiles", "quantiles", "Sound-paired speeding across the RT distribution",
+         "Each percentile compares sound-paired and tactile-only hits at that percentile. Equal counts match sample sizes within each record, cell and probe. Intervals are pointwise 95% recording-cluster confidence intervals."),
+    )
+    target = destination / "paper-results"
+    target.mkdir(exist_ok=True)
+    for number, (name, figure_id, title, caption) in enumerate(captions, start=1):
+        stem = f"full_cohort_{name}"
+        values = workbook / "paper_results" / f"{stem}.csv"
+        svg = render_figure(stem, values)
+        if svg != values.with_suffix(".svg").read_text(encoding="utf-8"):
+            raise RuntimeError(f"Stale full-cohort figure: {stem}")
+        shutil.copyfile(values, target / values.name)
+        allowed.append((target / values.name).resolve())
+        (target / f"{stem}.svg").write_text(svg, encoding="utf-8", newline="\n")
+        label = f"paper-{figure_id}-caption"
+        html = (f'<figure class="paper-figure" id="paper-{figure_id}" aria-labelledby="{label}">'
+                f'<figcaption id="{label}"><strong>Figure {number}.</strong> {title}.</figcaption>'
+                f'<div class="paper-plot" data-live-chart="width">{svg}</div>'
+                f'<p class="figure-note">{caption}</p>'
+                f'<p class="figure-downloads"><a href="paper-results/{stem}.svg" download>Download figure (SVG)</a> · '
+                f'<a href="paper-results/{stem}.csv" download>Figure data (CSV)</a></p></figure>')
+        marker = f"<!-- PAPER_FIGURE {name} -->"
+        if overview.count(marker) != 1:
+            raise RuntimeError(f"Missing or duplicated figure position: {stem}")
+        overview = overview.replace(marker, html)
+    return overview
+
+
 def render_spatial_frame(root):
     """Render aggregate questionnaire results from the verified browser archive."""
     with zipfile.ZipFile(root / "results/browser-analysis/browser-results.zip") as archive:
@@ -142,17 +181,16 @@ def render_spatial_frame(root):
                     f'<span class="spatial-track" aria-hidden="true">'
                     f'<span class="spatial-bar {key}" style="--spatial-share:{count / total:.8%}"></span></span></li>')
     return f'''<section id="spatial-frame" aria-labelledby="spatial-frame-title">
-<h4 id="spatial-frame-title">Spatial frame of reference after Viscereality and Control</h4>
-<p>Participants completed the pictographic Spatial Frame of Reference Continuum (SFoRC) after each condition. The study investigator confirmed the same A–H (1–8) coding as in the Breathing Experience preprint. The categories run from body-centered to environment-encompassing, so higher codes indicate a more spatially extended sense of self. <a href="https://doi.org/10.21203/rs.3.rs-10842634/v1">Breathing Experience preprint, section 2.4.2 and Figure 7</a></p>
+<h3 id="spatial-frame-title">Spatial frame of reference after Viscereality and Control</h3>
+<p>The scale runs from body-centered to environment-encompassing. Of {total} paired ratings, {spatial["higher"]} shifted toward a more extended frame after Viscereality, {spatial["lower"]} toward a less extended frame, and {spatial["ties"]} stayed in the same category. Among the {spatial["non_ties"]} participants who changed category, {float(spatial["higher_fraction_non_ties"]):.1%} shifted toward a more extended frame (exact 95% CI {float(spatial["higher_fraction_ci_low"]):.1%}–{float(spatial["higher_fraction_ci_high"]):.1%}, two-sided sign test <em>p</em> = {float(spatial["p"]):.5f}). This exploratory effect concerns self-reported experience. <a href="https://doi.org/10.21203/rs.3.rs-10842634/v1">Scale and pictograms</a>.</p>
 <figure id="spatial-frame-figure" aria-labelledby="spatial-frame-caption">
-<figcaption id="spatial-frame-caption"><strong>Figure 4</strong><br><em>Paired spatial-frame ratings after Viscereality and Control</em></figcaption>
+<figcaption id="spatial-frame-caption"><strong>Figure 5.</strong> Paired spatial-frame ratings after Viscereality and Control.</figcaption>
 <div data-live-chart="width">
 <ul class="spatial-directions" role="list">{''.join(bars)}</ul>
 <div class="spatial-axis" aria-hidden="true"><span>0</span><span>{total} pairs</span></div>
 </div>
 </figure>
-<p>Of the {total} participants with both ratings, <strong>{spatial["higher"]} reported a more spatially extended frame after Viscereality</strong> than after Control, {spatial["lower"]} reported a less spatially extended frame, and {spatial["ties"]} selected the same category. One record lacked a complete pair. Among the {spatial["non_ties"]} non-tied pairs, {float(spatial["higher_fraction_non_ties"]):.1%} had higher Viscereality ratings (exact 95% CI {float(spatial["higher_fraction_ci_low"]):.1%}–{float(spatial["higher_fraction_ci_high"]):.1%}, two-sided exact sign test <em>p</em> = {float(spatial["p"]):.5f}). This exploratory comparison uses the ordering of the categories.</p>
-<p>Higher pre-experiment MAIA-2 Trusting scores were associated with a larger numerical rating difference (Viscereality minus Control, Spearman ρ = {float(trusting["rho"]):.3f}, pointwise 95% participant-bootstrap CI [{float(trusting["ci_low"]):.3f}, {float(trusting["ci_high"]):.3f}], unadjusted permutation <em>p</em> = {float(trusting["p"]):.5f}, <em>n</em> = {trusting["n"]}). This exploratory association uses numerical code steps and assumes comparable spacing between adjacent categories. The findings concern self-reported experience. A change in the behavioral PPS boundary and a mediation pathway remain unestablished.</p>
+<details><summary>Exploratory association with MAIA-2 Trusting</summary><p>Pre-experiment Trusting scores correlated with the numerical rating difference (Spearman ρ = {float(trusting["rho"]):.3f}, pointwise 95% bootstrap CI [{float(trusting["ci_low"]):.3f}, {float(trusting["ci_high"]):.3f}], unadjusted permutation <em>p</em> = {float(trusting["p"]):.5f}, <em>n</em> = {trusting["n"]}). This comparison assumes comparable category steps and was one of eight subscale comparisons.</p></details>
 </section>'''
 
 
@@ -310,6 +348,7 @@ def build(output, development=False):
     soa_result = json.loads((soa_source / "results.json").read_text())
     page = output / "index.html"
     overview = page.read_text(encoding="utf-8").replace("<!-- SOA_APA -->", escape(soa_result["apa"]))
+    overview = render_paper_figures(overview, notebook.parent, output, allowed)
     maia_bars, questionnaire_data = questionnaire_view(root, people)
     overview = overview.replace("<!-- SPATIAL_FRAME -->", render_spatial_frame(root))
     page.write_text(overview.replace("<!-- MAIA_SUMMARY -->", maia_bars), encoding="utf-8")

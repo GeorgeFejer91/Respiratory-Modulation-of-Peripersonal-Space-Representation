@@ -2,6 +2,19 @@
 
 ## Session checkpoint
 
+- Living-paper Results (2026-12-03). The [current paper](../workbook/overview_assets/index.html)
+  reports matched baseline-corrected RT for all 42 records, with 41 recording
+  clusters for the main contrasts. Four [new vector figures and exact values](../workbook/paper_results/)
+  cover the observed trajectories, paired contrasts, held-probe prediction and
+  conditional hit quantiles. The paired spatial-frame figure accompanies the
+  exploratory self-report result. In the [equal-count check](../results/pps_replication/tail_contrast.csv),
+  the 90th-minus-25th difference attenuated from −33.88 to −7.80 ms after
+  matching available trials (six-pair Holm p = .455). All 40 quantile rows
+  were independently reproduced. The living HTML moves earlier cohort and
+  model details to supporting material. The production build and 75 workbook
+  tests passed. Main and remote matched at `43a59ae` at entry. The current
+  publication uses the Pages workflow; author review and the original
+  physiological/timing linkage limits remain open.
 - Full-cohort literature interpretation (2026-12-03). The lab-local review in
   `.for-ai-local/pps-replication-review/INTERPRETATION.md` maps the catalog's
   RT methods to the saved analyses. With the pooled matched baseline, the
