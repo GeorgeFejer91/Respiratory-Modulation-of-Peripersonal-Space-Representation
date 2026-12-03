@@ -86,19 +86,26 @@ five adjusted fits/five additional predictive folds in `session_specification.js
 and `SESSION_RESULTS.md` under that results directory. Early blocks of each
 intervention are not a fatigue exclusion. Neither time adjustment nor smoothing
 guarantees a supported PPS parameter effect.
-Fixed analyses retain `corrected RT = Audio–Tactile RT − Baseline RT`.
-Owner clarification (2026-10-23): baseline-corrected RT is the default primary
-outcome for the current SOA, phase and block analyses and subsequent RT analyses.
-Apply the retained participant × Condition × Phase baseline mean before the
-analysis-specific aggregation; do not use a grand baseline, nominal-SOA matching
-or normalization as a replacement. Raw AT RT remains an explicitly labelled
-reference/audit sensitivity unless the owner specifically requests raw RT.
-This changes current primary displays/results, not historical manuscript or
-preregistered raw-result snapshots. Segment 0 retains its separate benefit sign.
-Use the existing within-participant × Condition × Phase baseline mean as the
-primary correction for both interventions and phases; retain same-nominal-SOA
-subtraction as a timing-unverified sensitivity and raw RT as a reference. Propagate
-baseline-estimation uncertainty. Plateau normalization is not baseline subtraction.
+
+### Baseline correction for main RT analyses
+
+**Owner requirement (2026-12-03).** Use baseline-corrected RT for every main
+Study 5 RT analysis, including near–far, SOA, breathing phase, Viscereality,
+their interactions, and trial or block trends. Lead with the corrected estimates
+in tables, figures, results summaries, and direct answers about these effects.
+
+Define `corrected RT = Audio–Tactile RT − mean Baseline RT` using the retained
+tactile-only trials pooled across baseline SOAs within the same participant ×
+Condition × Phase cell. Apply that reference before aggregating RT and propagate
+its uncertainty, including covariance across probes that share a baseline.
+In joint models, use the corresponding matched AT-minus-Baseline contrast and
+carry the baseline uncertainty through the model. Report unavailable corrected
+estimates when the matched baseline is missing. Raw RT belongs in explicitly
+labelled descriptive, diagnostic, or sensitivity analyses and in faithful
+reproductions of the historical raw-RT preregistration. Treat same-nominal-SOA
+matching as a timing-unverified sensitivity. Use the pooled matched baseline as
+the primary reference even when it cancels from a within-cell near–far contrast.
+
 Owner display amendment (2026-10-22): Segment 0's baseline correction is a toggle,
 on by default, showing `baseline_benefit_ms = Baseline RT − Audio–Tactile RT`.
 Use the same matched baseline and retained data; preserve participant-weighted
@@ -107,6 +114,8 @@ direction in the table/chart and the derived CSV measure explicitly. Original
 trial records and `corrected_rt_ms` remain unchanged, including the ungrouped
 table, fixed analysis outputs and standalone pivot. Disable the toggle for the
 ungrouped original-record view. This display reversal is not a new model/refit.
+
+### PPS shape and model choices
 
 Retain the joint hierarchical sigmoid as the first nonlinear approach, alongside
 frequentist nonlinear estimation and linear/log-distance models. Report midpoint
@@ -177,8 +186,8 @@ The landing page is a compact twelve-section scientific overview, built from
 each later section contains one question and a link to its analysis/evidence.
 Segment 1 additionally shows its initial SOA graph and APA result directly.
 Segment 2 additionally answers the overall Inhale−Exhale RT question using the
-saved native primary40 paired contrasts: raw AT slowing during inhale and an
-inconclusive matched-baseline-corrected phase effect. It gives a compact answer,
+saved native primary40 paired contrasts, with an inconclusive matched-baseline
+phase effect and raw AT slowing as descriptive context. It gives a compact answer,
 cohort/weighting/uncertainty labels; the complete contrast family stays archived;
 it does not execute or refit that analysis in the browser.
 Owner explorer/citation amendment (2026-10-23): Segment 2 asks whether general
@@ -196,8 +205,8 @@ APA author–year links, accessible full-reference boxes and an alphabetical fin
 References segment. The linked extended review/source ledger retains access and
 comparison limits; directional agreement does not establish replication.
 
-Owner visualization amendment (2026-10-23): Figure 2 now makes the six raw
-Inhale−Exhale trial-group deltas the main visual as stacked rainclouds; preserve
+Owner visualization amendment (2026-10-23): Figure 2 displays six raw
+Inhale−Exhale trial-group deltas as descriptive rainclouds. Preserve explicit
 raw labels and the corrected overall inference above it. Owner cleanup
 (2026-10-23): omit the supplemental corrected-overall plot and
 its trailing explanatory paragraph/download-link list from the overview; retain

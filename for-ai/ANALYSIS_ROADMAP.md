@@ -2,6 +2,13 @@
 
 ## Session checkpoint
 
+- Main RT outcome (2026-12-03): the owner made
+  [matched baseline correction](PROJECT.md#baseline-correction-for-main-rt-analyses)
+  mandatory for every main RT analysis and its presentation. The current
+  full-cohort estimate of the Viscereality effect on the near–far benefit uses
+  the pooled matched reference. Its shared baseline cancels within each cell.
+  Local and remote `main` matched at `8365c50` at entry. This guidance update
+  is outside the Pages path filter.
 - Full-cohort PPS analysis (2026-12-02): the
   [native replication batch](orchestration/pps_replication/README.md) executed
   on all 42 released records at the owner's request, with the original 40-record

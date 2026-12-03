@@ -29,6 +29,7 @@ the easiest interpretation.
 | Need | Read |
 | --- | --- |
 | Scope, goals, boundaries, architecture, current state | [`PROJECT.md`](./PROJECT.md) |
+| Required outcome for any main Study 5 RT comparison | [Baseline correction for main RT analyses](./PROJECT.md#baseline-correction-for-main-rt-analyses) |
 | Resume active work, find current blockers and read the ordered checklist | [`ANALYSIS_ROADMAP.md`](./ANALYSIS_ROADMAP.md#session-checkpoint) |
 | Which installed skills apply and in what order | [`SKILLS.md`](./SKILLS.md) |
 | Find PPS Kit software, the methods paper, the publication catalog, or scoping-review evidence | [Related PPS Kit repositories](./related-repositories/README.md) |

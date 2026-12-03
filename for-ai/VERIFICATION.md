@@ -377,6 +377,11 @@ check all F/p/df against statsmodels AnovaRM, verify pairing/missing/duplicate-c
 handling, and include the primary table and actual CSV download in browser parity.
 Keep the omitted within-fit uncertainty explicit and all p values unadjusted.
 
+For every main RT result, verify that the estimate, interval, and test use the
+[required matched baseline](PROJECT.md#baseline-correction-for-main-rt-analyses)
+and that the corrected result leads the report. When a common baseline cancels
+from a near–far contrast, verify the algebra and label any raw cell means as raw.
+
 For the baseline-corrected model comparison (D-0014), first fix the finite
 numerical registry in `workbook/ANALYSIS_PLAN.md`. Verify the correction's sign and
 participant/Condition/Phase matching, sparse/missing baseline handling, covariance
